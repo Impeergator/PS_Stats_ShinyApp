@@ -12,12 +12,12 @@ library(shinyjs)
 ggplot2::theme_bw()
 
 # Load your fantasy football data (ensure this file is in the correct directory)
-weekly_lineups_df_rs <- setDT(read.csv2("data/weekly_lineups_df.csv"))
-weekly_lineups_df_ps <- setDT(read.csv2("data/weekly_lineups_df_playoffs.csv"))
+weekly_lineups_df_rs <- data.table::fread("data/weekly_lineups_df.csv")
+weekly_lineups_df_ps <- data.table::fread("data/weekly_lineups_df_playoffs.csv")
 weekly_lineups_df <- rbind(weekly_lineups_df_rs, weekly_lineups_df_ps)
 
 
-lookuptable <- setDT(read.csv2("data/lookuptable.csv"))
+lookuptable <- data.table::fread("data/lookuptable.csv")
 data.table::setorder(lookuptable, -year, -week, player)
 
 

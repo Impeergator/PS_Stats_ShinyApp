@@ -1,457 +1,511 @@
-year;week;name;full_team_name;full_name;position;team;starter_points;name.gegner;full_team_name.gegner;starter_id;gsis_id;first_name;last_name;roster_position;user_id;roster_id
-2016;15;Flo;Allahu Akbar Bombers;ATL;DEF;ATL;14;Lukas;Vienna Peerfects;ATL;NA;Dave;Caldwell;DEF;618949694634192896;4
-2016;15;Flo;Allahu Akbar Bombers;Aaron Rodgers;QB;GB;10,5;Lukas;Vienna Peerfects;96;00-0023459;Aaron;Rodgers;QB;618949694634192896;4
-2016;15;Flo;Allahu Akbar Bombers;Davante Adams;WR;GB;2,5;Lukas;Vienna Peerfects;2133;00-0031381;Davante;Adams;WR2;618949694634192896;4
-2016;15;Flo;Allahu Akbar Bombers;David Johnson;RB;ARI;20,8;Lukas;Vienna Peerfects;2391;00-0032187;David;Johnson;RB;618949694634192896;4
-2016;15;Flo;Allahu Akbar Bombers;Jimmy Graham;TE;SEA;3,1;Lukas;Vienna Peerfects;616;00-0027696;Jimmy;Graham;TE;618949694634192896;4
-2016;15;Flo;Allahu Akbar Bombers;LeSean McCoy;FLEX;BUF;26,9;Lukas;Vienna Peerfects;676;00-0027029;LeSean;McCoy;FLEX;618949694634192896;4
-2016;15;Flo;Allahu Akbar Bombers;Matt Bryant;K;ATL;14;Lukas;Vienna Peerfects;127;00-0020578;Matt;Bryant;K;618949694634192896;4
-2016;15;Flo;Allahu Akbar Bombers;T.Y. Hilton;WR;IND;4,5;Lukas;Vienna Peerfects;1110;00-0029608;T.Y.;Hilton;WR1;618949694634192896;4
-2016;15;Kracher;Vienna Porn Legends;Dak Prescott;QB;DAL;17,95;Sipper;Gotham Knights;3294;00-0033077;Dak;Prescott;QB;499669068995883008;2
-2016;15;Kracher;Vienna Porn Legends;Demaryius Thomas;WR;DEN;9,1;Sipper;Gotham Knights;560;00-0027874;Demaryius;Thomas;WR2;499669068995883008;2
-2016;15;Kracher;Vienna Porn Legends;Ezekiel Elliott;RB;DAL;22,8;Sipper;Gotham Knights;3164;00-0033045;Ezekiel;Elliott;RB;499669068995883008;2
-2016;15;Kracher;Vienna Porn Legends;Justin Tucker;K;BAL;12;Sipper;Gotham Knights;1264;00-0029597;Justin;Tucker;K;499669068995883008;2
-2016;15;Kracher;Vienna Porn Legends;Kyle Rudolph;TE;MIN;9,7;Sipper;Gotham Knights;943;00-0027981;Kyle;Rudolph;TE;499669068995883008;2
-2016;15;Kracher;Vienna Porn Legends;Latavius Murray;FLEX;LV;4,2;Sipper;Gotham Knights;1476;00-0030513;Latavius;Murray;FLEX;499669068995883008;2
-2016;15;Kracher;Vienna Porn Legends;Odell Beckham;WR;NYG;12,3;Sipper;Gotham Knights;2078;00-0031235;Odell;Beckham;WR1;499669068995883008;2
-2016;15;Kracher;Vienna Porn Legends;SEA;DEF;SEA;19;Sipper;Gotham Knights;SEA;NA;Dave;Caldwell;DEF;499669068995883008;2
-2016;15;Lukas;Vienna Peerfects;Carlos Hyde;RB;SF;3,7;Flo;Allahu Akbar Bombers;2257;00-0031045;Carlos;Hyde;RB;300271201459122176;1
-2016;15;Lukas;Vienna Peerfects;Dan Bailey;K;DAL;14;Flo;Allahu Akbar Bombers;899;00-0028660;Dan;Bailey;K;300271201459122176;1
-2016;15;Lukas;Vienna Peerfects;Doug Baldwin;WR;SEA;8,5;Flo;Allahu Akbar Bombers;988;00-0028434;Doug;Baldwin;WR1;300271201459122176;1
-2016;15;Lukas;Vienna Peerfects;Jeremy Hill;FLEX;CIN;10,1;Flo;Allahu Akbar Bombers;1892;00-0031301;Jeremy;Hill;FLEX;300271201459122176;1
-2016;15;Lukas;Vienna Peerfects;Kirk Cousins;QB;WAS;8,85;Flo;Allahu Akbar Bombers;1166;00-0029604;Kirk;Cousins;QB;300271201459122176;1
-2016;15;Lukas;Vienna Peerfects;MIN;DEF;MIN;-1;Flo;Allahu Akbar Bombers;MIN;NA;Dave;Caldwell;DEF;300271201459122176;1
-2016;15;Lukas;Vienna Peerfects;Mike Evans;WR;TB;5,9;Flo;Allahu Akbar Bombers;2216;00-0031408;Mike;Evans;WR2;300271201459122176;1
-2016;15;Lukas;Vienna Peerfects;Travis Kelce;TE;KC;4,1;Flo;Allahu Akbar Bombers;1466;00-0030506;Travis;Kelce;TE;300271201459122176;1
-2016;15;Sipper;Gotham Knights;BUF;DEF;BUF;14;Kracher;Vienna Porn Legends;BUF;NA;Dave;Caldwell;DEF;867385478100488192;8
-2016;15;Sipper;Gotham Knights;Brandon McManus;K;DEN;3;Kracher;Vienna Porn Legends;1433;00-0029822;Brandon;McManus;K;867385478100488192;8
-2016;15;Sipper;Gotham Knights;DeSean Jackson;WR;WAS;11,1;Kracher;Vienna Porn Legends;147;00-0026189;DeSean;Jackson;WR1;867385478100488192;8
-2016;15;Sipper;Gotham Knights;Dez Bryant;WR;DAL;8,2;Kracher;Vienna Porn Legends;574;00-0027902;Dez;Bryant;WR2;867385478100488192;8
-2016;15;Sipper;Gotham Knights;Le'Veon Bell;FLEX;PIT;13,1;Kracher;Vienna Porn Legends;1408;00-0030496;Le'Veon;Bell;FLEX;867385478100488192;8
-2016;15;Sipper;Gotham Knights;Matt Ryan;QB;ATL;23,2;Kracher;Vienna Porn Legends;24;00-0026143;Matt;Ryan;QB;867385478100488192;8
-2016;15;Sipper;Gotham Knights;Tevin Coleman;RB;ATL;5,6;Kracher;Vienna Porn Legends;2378;00-0032058;Tevin;Coleman;RB;867385478100488192;8
-2016;15;Sipper;Gotham Knights;Tyler Eifert;TE;CIN;0,9;Kracher;Vienna Porn Legends;1388;00-0030549;Tyler;Eifert;TE;867385478100488192;8
-2016;16;Flo;Allahu Akbar Bombers;Aaron Rodgers;QB;GB;39,65;Kracher;Vienna Porn Legends;96;00-0023459;Aaron;Rodgers;QB;618949694634192896;4
-2016;16;Flo;Allahu Akbar Bombers;David Johnson;RB;ARI;24,6;Kracher;Vienna Porn Legends;2391;00-0032187;David;Johnson;RB;618949694634192896;4
-2016;16;Flo;Allahu Akbar Bombers;GB;DEF;GB;11;Kracher;Vienna Porn Legends;GB;NA;Dave;Caldwell;DEF;618949694634192896;4
-2016;16;Flo;Allahu Akbar Bombers;LeSean McCoy;FLEX;BUF;19,5;Kracher;Vienna Porn Legends;676;00-0027029;LeSean;McCoy;FLEX;618949694634192896;4
-2016;16;Flo;Allahu Akbar Bombers;Matt Bryant;K;ATL;19;Kracher;Vienna Porn Legends;127;00-0020578;Matt;Bryant;K;618949694634192896;4
-2016;16;Flo;Allahu Akbar Bombers;Michael Crabtree;WR;LV;8;Kracher;Vienna Porn Legends;455;00-0026986;Michael;Crabtree;WR2;618949694634192896;4
-2016;16;Flo;Allahu Akbar Bombers;T.Y. Hilton;WR;IND;11,5;Kracher;Vienna Porn Legends;1110;00-0029608;T.Y.;Hilton;WR1;618949694634192896;4
-2016;16;Flo;Allahu Akbar Bombers;Zach Ertz;TE;PHI;3,3;Kracher;Vienna Porn Legends;1339;00-0030061;Zach;Ertz;TE;618949694634192896;4
-2016;16;Kracher;Vienna Porn Legends;Dak Prescott;QB;DAL;28,1;Flo;Allahu Akbar Bombers;3294;00-0033077;Dak;Prescott;QB;499669068995883008;2
-2016;16;Kracher;Vienna Porn Legends;Demaryius Thomas;WR;DEN;2;Flo;Allahu Akbar Bombers;560;00-0027874;Demaryius;Thomas;WR2;499669068995883008;2
-2016;16;Kracher;Vienna Porn Legends;Ezekiel Elliott;RB;DAL;19,2;Flo;Allahu Akbar Bombers;3164;00-0033045;Ezekiel;Elliott;RB;499669068995883008;2
-2016;16;Kracher;Vienna Porn Legends;Justin Tucker;K;BAL;14;Flo;Allahu Akbar Bombers;1264;00-0029597;Justin;Tucker;K;499669068995883008;2
-2016;16;Kracher;Vienna Porn Legends;Kyle Rudolph;TE;MIN;5,3;Flo;Allahu Akbar Bombers;943;00-0027981;Kyle;Rudolph;TE;499669068995883008;2
-2016;16;Kracher;Vienna Porn Legends;LAC;DEF;LAC;14;Flo;Allahu Akbar Bombers;LAC;NA;Dave;Caldwell;DEF;499669068995883008;2
-2016;16;Kracher;Vienna Porn Legends;Latavius Murray;FLEX;LV;5,1;Flo;Allahu Akbar Bombers;1476;00-0030513;Latavius;Murray;FLEX;499669068995883008;2
-2016;16;Kracher;Vienna Porn Legends;Odell Beckham;WR;NYG;15;Flo;Allahu Akbar Bombers;2078;00-0031235;Odell;Beckham;WR1;499669068995883008;2
-2017;15;Jan;Ottakring Chababos;Chris Boswell;K;NA;7;Matthias;Doeblinger Ghettoboys;1945;00-0031136;Chris;Boswell;K;851836703332212736;7
-2017;15;Jan;Ottakring Chababos;Dak Prescott;QB;NA;10,8;Matthias;Doeblinger Ghettoboys;3294;00-0033077;Dak;Prescott;QB;851836703332212736;7
-2017;15;Jan;Ottakring Chababos;Devonta Freeman;RB;NA;22,4;Matthias;Doeblinger Ghettoboys;2168;00-0031285;Devonta;Freeman;RB;851836703332212736;7
-2017;15;Jan;Ottakring Chababos;Evan Engram;TE;NA;10,1;Matthias;Doeblinger Ghettoboys;4066;00-0033881;Evan;Engram;TE;851836703332212736;7
-2017;15;Jan;Ottakring Chababos;Jarvis Landry;WR;NA;9,9;Matthias;Doeblinger Ghettoboys;1825;00-0031382;Jarvis;Landry;WR1;851836703332212736;7
-2017;15;Jan;Ottakring Chababos;Marvin Jones;WR;NA;8,5;Matthias;Doeblinger Ghettoboys;1067;00-0029293;Marvin;Jones;WR2;851836703332212736;7
-2017;15;Jan;Ottakring Chababos;PHI;DEF;PHI;6;Matthias;Doeblinger Ghettoboys;PHI;NA;Dave;Caldwell;DEF;851836703332212736;7
-2017;15;Jan;Ottakring Chababos;Todd Gurley;FLEX;NA;38;Matthias;Doeblinger Ghettoboys;2315;00-0032241;Todd;Gurley;FLEX;851836703332212736;7
-2017;15;Lukas;Vienna Peerfects;Alvin Kamara;FLEX;NA;13,9;Sipper;Gotham Knights;4035;00-0033906;Alvin;Kamara;FLEX;300271201459122176;1
-2017;15;Lukas;Vienna Peerfects;Brandin Cooks;WR;NA;11;Sipper;Gotham Knights;2197;00-0031236;Brandin;Cooks;WR1;300271201459122176;1
-2017;15;Lukas;Vienna Peerfects;DEN;DEF;DEN;6;Sipper;Gotham Knights;DEN;NA;Dave;Caldwell;DEF;300271201459122176;1
-2017;15;Lukas;Vienna Peerfects;Drew Brees;QB;NA;20,95;Sipper;Gotham Knights;289;00-0020531;Drew;Brees;QB;300271201459122176;1
-2017;15;Lukas;Vienna Peerfects;Harrison Butker;K;NA;10;Sipper;Gotham Knights;4227;00-0033303;Harrison;Butker;K;300271201459122176;1
-2017;15;Lukas;Vienna Peerfects;Jamaal Williams;RB;NA;3;Sipper;Gotham Knights;4149;00-0033948;Jamaal;Williams;RB;300271201459122176;1
-2017;15;Lukas;Vienna Peerfects;Jimmy Graham;TE;NA;-0,1;Sipper;Gotham Knights;616;00-0027696;Jimmy;Graham;TE;300271201459122176;1
-2017;15;Lukas;Vienna Peerfects;Josh Gordon;WR;NA;4,7;Sipper;Gotham Knights;1244;00-0029664;Josh;Gordon;WR2;300271201459122176;1
-2017;15;Matthias;Doeblinger Ghettoboys;A.J. Green;WR;NA;3;Jan;Ottakring Chababos;830;00-0027942;A.J.;Green;WR2;788517875064360960;3
-2017;15;Matthias;Doeblinger Ghettoboys;Davante Adams;WR;NA;10,7;Jan;Ottakring Chababos;2133;00-0031381;Davante;Adams;WR1;788517875064360960;3
-2017;15;Matthias;Doeblinger Ghettoboys;Kerwynn Williams;RB;NA;6,1;Jan;Ottakring Chababos;1441;00-0030117;Kerwynn;Williams;RB;788517875064360960;3
-2017;15;Matthias;Doeblinger Ghettoboys;Marshawn Lynch;FLEX;NA;9,2;Jan;Ottakring Chababos;745;00-0025399;Marshawn;Lynch;FLEX;788517875064360960;3
-2017;15;Matthias;Doeblinger Ghettoboys;NO;DEF;NO;8;Jan;Ottakring Chababos;NO;NA;Dave;Caldwell;DEF;788517875064360960;3
-2017;15;Matthias;Doeblinger Ghettoboys;Russell Wilson;QB;NA;5;Jan;Ottakring Chababos;1234;00-0029263;Russell;Wilson;QB;788517875064360960;3
-2017;15;Matthias;Doeblinger Ghettoboys;Wil Lutz;K;NA;5;Jan;Ottakring Chababos;3678;00-0032569;Wil;Lutz;K;788517875064360960;3
-2017;15;Matthias;Doeblinger Ghettoboys;Zach Ertz;TE;NA;10,6;Jan;Ottakring Chababos;1339;00-0030061;Zach;Ertz;TE;788517875064360960;3
-2017;15;Sipper;Gotham Knights;Blake Bortles;QB;NA;30,3;Lukas;Vienna Peerfects;1979;00-0031407;Blake;Bortles;QB;867385478100488192;8
-2017;15;Sipper;Gotham Knights;Kareem Hunt;RB;NA;30,6;Lukas;Vienna Peerfects;4098;00-0033923;Kareem;Hunt;RB;867385478100488192;8
-2017;15;Sipper;Gotham Knights;Keenan Allen;WR;NA;5,4;Lukas;Vienna Peerfects;1479;00-0030279;Keenan;Allen;WR2;867385478100488192;8
-2017;15;Sipper;Gotham Knights;LeSean McCoy;FLEX;NA;19,6;Lukas;Vienna Peerfects;676;00-0027029;LeSean;McCoy;FLEX;867385478100488192;8
-2017;15;Sipper;Gotham Knights;Michael Thomas;WR;NA;14,3;Lukas;Vienna Peerfects;3199;00-0032765;Michael;Thomas;WR1;867385478100488192;8
-2017;15;Sipper;Gotham Knights;Stephen Gostkowski;K;NA;5;Lukas;Vienna Peerfects;110;00-0024333;Stephen;Gostkowski;K;867385478100488192;8
-2017;15;Sipper;Gotham Knights;Travis Kelce;TE;NA;4,6;Lukas;Vienna Peerfects;1466;00-0030506;Travis;Kelce;TE;867385478100488192;8
-2017;15;Sipper;Gotham Knights;WAS;DEF;WAS;12;Lukas;Vienna Peerfects;WAS;NA;Dave;Caldwell;DEF;867385478100488192;8
-2017;16;Jan;Ottakring Chababos;Chris Boswell;K;NA;8;Sipper;Gotham Knights;1945;00-0031136;Chris;Boswell;K;851836703332212736;7
-2017;16;Jan;Ottakring Chababos;Dak Prescott;QB;NA;1,15;Sipper;Gotham Knights;3294;00-0033077;Dak;Prescott;QB;851836703332212736;7
-2017;16;Jan;Ottakring Chababos;Devonta Freeman;RB;NA;2,6;Sipper;Gotham Knights;2168;00-0031285;Devonta;Freeman;RB;851836703332212736;7
-2017;16;Jan;Ottakring Chababos;Evan Engram;TE;NA;1,2;Sipper;Gotham Knights;4066;00-0033881;Evan;Engram;TE;851836703332212736;7
-2017;16;Jan;Ottakring Chababos;Jarvis Landry;WR;NA;2,1;Sipper;Gotham Knights;1825;00-0031382;Jarvis;Landry;WR2;851836703332212736;7
-2017;16;Jan;Ottakring Chababos;MIN;DEF;MIN;17;Sipper;Gotham Knights;MIN;NA;Dave;Caldwell;DEF;851836703332212736;7
-2017;16;Jan;Ottakring Chababos;Marvin Jones;WR;NA;5;Sipper;Gotham Knights;1067;00-0029293;Marvin;Jones;WR1;851836703332212736;7
-2017;16;Jan;Ottakring Chababos;Todd Gurley;FLEX;NA;37,6;Sipper;Gotham Knights;2315;00-0032241;Todd;Gurley;FLEX;851836703332212736;7
-2017;16;Sipper;Gotham Knights;Blake Bortles;QB;NA;23,2;Jan;Ottakring Chababos;1979;00-0031407;Blake;Bortles;QB;867385478100488192;8
-2017;16;Sipper;Gotham Knights;Kareem Hunt;RB;NA;15,6;Jan;Ottakring Chababos;4098;00-0033923;Kareem;Hunt;RB;867385478100488192;8
-2017;16;Sipper;Gotham Knights;Keenan Allen;WR;NA;6,3;Jan;Ottakring Chababos;1479;00-0030279;Keenan;Allen;WR2;867385478100488192;8
-2017;16;Sipper;Gotham Knights;LAC;DEF;LAC;16;Jan;Ottakring Chababos;LAC;NA;Dave;Caldwell;DEF;867385478100488192;8
-2017;16;Sipper;Gotham Knights;LeSean McCoy;FLEX;NA;14,7;Jan;Ottakring Chababos;676;00-0027029;LeSean;McCoy;FLEX;867385478100488192;8
-2017;16;Sipper;Gotham Knights;Michael Thomas;WR;NA;6,6;Jan;Ottakring Chababos;3199;00-0032765;Michael;Thomas;WR1;867385478100488192;8
-2017;16;Sipper;Gotham Knights;Stephen Gostkowski;K;NA;10;Jan;Ottakring Chababos;110;00-0024333;Stephen;Gostkowski;K;867385478100488192;8
-2017;16;Sipper;Gotham Knights;Travis Kelce;TE;NA;9,7;Jan;Ottakring Chababos;1466;00-0030506;Travis;Kelce;TE;867385478100488192;8
-2018;15;Edin;Ottakringer Radler;ATL;DEF;ATL;22;Flo;Swiss Bombers;ATL;NA;Dave;Caldwell;DEF;788788865686233088;5
-2018;15;Edin;Ottakringer Radler;Adam Humphries;WR;NA;2,3;Flo;Swiss Bombers;2822;00-0032009;Adam;Humphries;WR2;788788865686233088;5
-2018;15;Edin;Ottakringer Radler;Ben Roethlisberger;QB;NA;13,45;Flo;Swiss Bombers;138;00-0022924;Ben;Roethlisberger;QB;788788865686233088;5
-2018;15;Edin;Ottakringer Radler;Doug Martin;FLEX;NA;3,9;Flo;Swiss Bombers;1195;00-0029613;Doug;Martin;FLEX;788788865686233088;5
-2018;15;Edin;Ottakringer Radler;Jarvis Landry;WR;NA;3,7;Flo;Swiss Bombers;1825;00-0031382;Jarvis;Landry;WR1;788788865686233088;5
-2018;15;Edin;Ottakringer Radler;Ka'imi Fairbairn;K;NA;17;Flo;Swiss Bombers;3451;00-0032726;Ka'imi;Fairbairn;K;788788865686233088;5
-2018;15;Edin;Ottakringer Radler;Lamar Miller;RB;NA;0,8;Flo;Swiss Bombers;1048;00-0029615;Lamar;Miller;RB;788788865686233088;5
-2018;15;Edin;Ottakringer Radler;Travis Kelce;TE;NA;6,1;Flo;Swiss Bombers;1466;00-0030506;Travis;Kelce;TE;788788865686233088;5
-2018;15;Flo;Swiss Bombers;Brandin Cooks;WR;NA;5,9;Edin;Ottakringer Radler;2197;00-0031236;Brandin;Cooks;WR2;618949694634192896;4
-2018;15;Flo;Swiss Bombers;DEN;DEF;DEN;9;Edin;Ottakringer Radler;DEN;NA;Dave;Caldwell;DEF;618949694634192896;4
-2018;15;Flo;Swiss Bombers;Dalvin Cook;FLEX;NA;26,3;Edin;Ottakringer Radler;4029;00-0033893;Dalvin;Cook;FLEX;618949694634192896;4
-2018;15;Flo;Swiss Bombers;Eric Ebron;TE;NA;0,8;Edin;Ottakringer Radler;2118;00-0031387;Eric;Ebron;TE;618949694634192896;4
-2018;15;Flo;Swiss Bombers;Lamar Jackson;QB;NA;16,05;Edin;Ottakringer Radler;4881;00-0034796;Lamar;Jackson;QB;618949694634192896;4
-2018;15;Flo;Swiss Bombers;T.Y. Hilton;WR;NA;8,5;Edin;Ottakringer Radler;1110;00-0029608;T.Y.;Hilton;WR1;618949694634192896;4
-2018;15;Flo;Swiss Bombers;Todd Gurley;RB;NA;22,4;Edin;Ottakringer Radler;2315;00-0032241;Todd;Gurley;RB;618949694634192896;4
-2018;15;Flo;Swiss Bombers;Wil Lutz;K;NA;4;Edin;Ottakringer Radler;3678;00-0032569;Wil;Lutz;K;618949694634192896;4
-2018;15;Lukas;Vienna Peerfects;Alvin Kamara;FLEX;NA;15,3;Matthias;Stadlauer Ghettoboys;4035;00-0033906;Alvin;Kamara;FLEX;300271201459122176;1
-2018;15;Lukas;Vienna Peerfects;Brett Maher;K;NA;0;Matthias;Stadlauer Ghettoboys;4958;00-0030332;Brett;Maher;K;300271201459122176;1
-2018;15;Lukas;Vienna Peerfects;Chris Carson;RB;NA;19,8;Matthias;Stadlauer Ghettoboys;4273;00-0033594;Chris;Carson;RB;300271201459122176;1
-2018;15;Lukas;Vienna Peerfects;David Njoku;TE;NA;3;Matthias;Stadlauer Ghettoboys;4033;00-0033885;David;Njoku;TE;300271201459122176;1
-2018;15;Lukas;Vienna Peerfects;JAX;DEF;JAX;10;Matthias;Stadlauer Ghettoboys;JAX;NA;Dave;Caldwell;DEF;300271201459122176;1
-2018;15;Lukas;Vienna Peerfects;Michael Thomas;WR;NA;4,9;Matthias;Stadlauer Ghettoboys;3199;00-0032765;Michael;Thomas;WR1;300271201459122176;1
-2018;15;Lukas;Vienna Peerfects;Russell Wilson;QB;NA;19,35;Matthias;Stadlauer Ghettoboys;1234;00-0029263;Russell;Wilson;QB;300271201459122176;1
-2018;15;Lukas;Vienna Peerfects;Tyreek Hill;WR;NA;4,1;Matthias;Stadlauer Ghettoboys;3321;00-0033040;Tyreek;Hill;WR2;300271201459122176;1
-2018;15;Matthias;Stadlauer Ghettoboys;Andrew Luck;QB;NA;10,6;Lukas;Vienna Peerfects;1111;00-0029668;Andrew;Luck;QB;788517875064360960;3
-2018;15;Matthias;Stadlauer Ghettoboys;Greg Zuerlein;K;NA;9;Lukas;Vienna Peerfects;1266;00-0029621;Greg;Zuerlein;K;788517875064360960;3
-2018;15;Matthias;Stadlauer Ghettoboys;James White;FLEX;NA;3,7;Lukas;Vienna Peerfects;1848;00-0031062;James;White;FLEX;788517875064360960;3
-2018;15;Matthias;Stadlauer Ghettoboys;Jared Cook;TE;NA;2,3;Lukas;Vienna Peerfects;367;00-0027061;Jared;Cook;TE;788517875064360960;3
-2018;15;Matthias;Stadlauer Ghettoboys;Jordan Howard;RB;NA;11,5;Lukas;Vienna Peerfects;3306;00-0032780;Jordan;Howard;RB;788517875064360960;3
-2018;15;Matthias;Stadlauer Ghettoboys;Julio Jones;WR;NA;13,2;Lukas;Vienna Peerfects;947;00-0027944;Julio;Jones;WR1;788517875064360960;3
-2018;15;Matthias;Stadlauer Ghettoboys;NO;DEF;NO;14;Lukas;Vienna Peerfects;NO;NA;Dave;Caldwell;DEF;788517875064360960;3
-2018;15;Matthias;Stadlauer Ghettoboys;Robert Woods;WR;NA;9,3;Lukas;Vienna Peerfects;1352;00-0030431;Robert;Woods;WR2;788517875064360960;3
-2018;16;Flo;Swiss Bombers;Brandin Cooks;WR;NA;6,2;Lukas;Vienna Peerfects;2197;00-0031236;Brandin;Cooks;WR2;618949694634192896;4
-2018;16;Flo;Swiss Bombers;Dalvin Cook;RB;NA;10,8;Lukas;Vienna Peerfects;4029;00-0033893;Dalvin;Cook;RB;618949694634192896;4
-2018;16;Flo;Swiss Bombers;Deshaun Watson;QB;NA;34,85;Lukas;Vienna Peerfects;4017;00-0033537;Deshaun;Watson;QB;618949694634192896;4
-2018;16;Flo;Swiss Bombers;Eric Ebron;TE;NA;2,8;Lukas;Vienna Peerfects;2118;00-0031387;Eric;Ebron;TE;618949694634192896;4
-2018;16;Flo;Swiss Bombers;Josh Reynolds;FLEX;NA;4,4;Lukas;Vienna Peerfects;4171;00-0033943;Josh;Reynolds;FLEX;618949694634192896;4
-2018;16;Flo;Swiss Bombers;T.Y. Hilton;WR;NA;13,8;Lukas;Vienna Peerfects;1110;00-0029608;T.Y.;Hilton;WR1;618949694634192896;4
-2018;16;Flo;Swiss Bombers;TEN;DEF;TEN;14;Lukas;Vienna Peerfects;TEN;NA;Dave;Caldwell;DEF;618949694634192896;4
-2018;16;Flo;Swiss Bombers;Wil Lutz;K;NA;7;Lukas;Vienna Peerfects;3678;00-0032569;Wil;Lutz;K;618949694634192896;4
-2018;16;Lukas;Vienna Peerfects;Alvin Kamara;FLEX;NA;20,5;Flo;Swiss Bombers;4035;00-0033906;Alvin;Kamara;FLEX;300271201459122176;1
-2018;16;Lukas;Vienna Peerfects;Brett Maher;K;NA;8;Flo;Swiss Bombers;4958;00-0030332;Brett;Maher;K;300271201459122176;1
-2018;16;Lukas;Vienna Peerfects;CHI;DEF;CHI;9;Flo;Swiss Bombers;CHI;NA;Dave;Caldwell;DEF;300271201459122176;1
-2018;16;Lukas;Vienna Peerfects;Chris Carson;RB;NA;21,6;Flo;Swiss Bombers;4273;00-0033594;Chris;Carson;RB;300271201459122176;1
-2018;16;Lukas;Vienna Peerfects;David Njoku;TE;NA;12,3;Flo;Swiss Bombers;4033;00-0033885;David;Njoku;TE;300271201459122176;1
-2018;16;Lukas;Vienna Peerfects;Michael Thomas;WR;NA;15,9;Flo;Swiss Bombers;3199;00-0032765;Michael;Thomas;WR1;300271201459122176;1
-2018;16;Lukas;Vienna Peerfects;Russell Wilson;QB;NA;31,25;Flo;Swiss Bombers;1234;00-0029263;Russell;Wilson;QB;300271201459122176;1
-2018;16;Lukas;Vienna Peerfects;Tyreek Hill;WR;NA;9,1;Flo;Swiss Bombers;3321;00-0033040;Tyreek;Hill;WR2;300271201459122176;1
-2019;15;Flo;Swiss Bombers;Aaron Jones;RB;NA;15,1;Kracher;Penzinger Pornstars;4199;00-0033293;Aaron;Jones;RB;618949694634192896;4
-2019;15;Flo;Swiss Bombers;Chris Godwin;WR;NA;12,1;Kracher;Penzinger Pornstars;4037;00-0033921;Chris;Godwin;WR1;618949694634192896;4
-2019;15;Flo;Swiss Bombers;DeAndre Hopkins;WR;NA;11,9;Kracher;Penzinger Pornstars;1426;00-0030564;DeAndre;Hopkins;WR2;618949694634192896;4
-2019;15;Flo;Swiss Bombers;George Kittle;TE;NA;12,4;Kracher;Penzinger Pornstars;4217;00-0033288;George;Kittle;TE;618949694634192896;4
-2019;15;Flo;Swiss Bombers;Jason Myers;K;NA;4;Kracher;Penzinger Pornstars;2747;00-0031492;Jason;Myers;K;618949694634192896;4
-2019;15;Flo;Swiss Bombers;Lamar Jackson;QB;NA;42,2;Kracher;Penzinger Pornstars;4881;00-0034796;Lamar;Jackson;QB;618949694634192896;4
-2019;15;Flo;Swiss Bombers;Phillip Lindsay;FLEX;NA;3,2;Kracher;Penzinger Pornstars;5170;00-0034109;Phillip;Lindsay;FLEX;618949694634192896;4
-2019;15;Flo;Swiss Bombers;SEA;DEF;SEA;11;Kracher;Penzinger Pornstars;SEA;NA;Dave;Caldwell;DEF;618949694634192896;4
-2019;15;Jan;Ottakring Chababos;Austin Hooper;TE;NA;2;Sipper;Gotham Knights;3202;00-0032392;Austin;Hooper;TE;851836703332212736;7
-2019;15;Jan;Ottakring Chababos;Chris Carson;RB;NA;23,7;Sipper;Gotham Knights;4273;00-0033594;Chris;Carson;RB;851836703332212736;7
-2019;15;Jan;Ottakring Chababos;Cooper Kupp;WR;NA;9,1;Sipper;Gotham Knights;4039;00-0033908;Cooper;Kupp;WR2;851836703332212736;7
-2019;15;Jan;Ottakring Chababos;Davante Adams;WR;NA;15,3;Sipper;Gotham Knights;2133;00-0031381;Davante;Adams;WR1;851836703332212736;7
-2019;15;Jan;Ottakring Chababos;Deshaun Watson;QB;NA;17,35;Sipper;Gotham Knights;4017;00-0033537;Deshaun;Watson;QB;851836703332212736;7
-2019;15;Jan;Ottakring Chababos;Greg Zuerlein;K;NA;1;Sipper;Gotham Knights;1266;00-0029621;Greg;Zuerlein;K;851836703332212736;7
-2019;15;Jan;Ottakring Chababos;PIT;DEF;PIT;9;Sipper;Gotham Knights;PIT;NA;Dave;Caldwell;DEF;851836703332212736;7
-2019;15;Jan;Ottakring Chababos;Todd Gurley;FLEX;NA;15,8;Sipper;Gotham Knights;2315;00-0032241;Todd;Gurley;FLEX;851836703332212736;7
-2019;15;Kracher;Penzinger Pornstars;BAL;DEF;BAL;8;Flo;Swiss Bombers;BAL;NA;Dave;Caldwell;DEF;499669068995883008;2
-2019;15;Kracher;Penzinger Pornstars;Ezekiel Elliott;RB;NA;26;Flo;Swiss Bombers;3164;00-0033045;Ezekiel;Elliott;RB;499669068995883008;2
-2019;15;Kracher;Penzinger Pornstars;Josh Jacobs;FLEX;NA;10,9;Flo;Swiss Bombers;5850;00-0035700;Josh;Jacobs;FLEX;499669068995883008;2
-2019;15;Kracher;Penzinger Pornstars;Julio Jones;WR;NA;23,4;Flo;Swiss Bombers;947;00-0027944;Julio;Jones;WR1;499669068995883008;2
-2019;15;Kracher;Penzinger Pornstars;Justin Tucker;K;NA;3;Flo;Swiss Bombers;1264;00-0029597;Justin;Tucker;K;499669068995883008;2
-2019;15;Kracher;Penzinger Pornstars;Kenny Golladay;WR;NA;4,4;Flo;Swiss Bombers;4131;00-0033932;Kenny;Golladay;WR2;499669068995883008;2
-2019;15;Kracher;Penzinger Pornstars;Patrick Mahomes;QB;NA;24,1;Flo;Swiss Bombers;4046;00-0033873;Patrick;Mahomes;QB;499669068995883008;2
-2019;15;Kracher;Penzinger Pornstars;Tyler Higbee;TE;NA;11,1;Flo;Swiss Bombers;3271;00-0033110;Tyler;Higbee;TE;499669068995883008;2
-2019;15;Sipper;Gotham Knights;Amari Cooper;WR;NA;1,9;Jan;Ottakring Chababos;2309;00-0031544;Amari;Cooper;WR2;867385478100488192;8
-2019;15;Sipper;Gotham Knights;Austin Seibert;K;NA;6;Jan;Ottakring Chababos;6219;00-0035145;Austin;Seibert;K;867385478100488192;8
-2019;15;Sipper;Gotham Knights;Derrick Henry;RB;NA;8,6;Jan;Ottakring Chababos;3198;00-0032764;Derrick;Henry;RB;867385478100488192;8
-2019;15;Sipper;Gotham Knights;Jameis Winston;QB;NA;38,3;Jan;Ottakring Chababos;2306;00-0031503;Jameis;Winston;QB;867385478100488192;8
-2019;15;Sipper;Gotham Knights;Keenan Allen;WR;NA;9,9;Jan;Ottakring Chababos;1479;00-0030279;Keenan;Allen;WR1;867385478100488192;8
-2019;15;Sipper;Gotham Knights;NE;DEF;NE;23;Jan;Ottakring Chababos;NE;NA;Dave;Caldwell;DEF;867385478100488192;8
-2019;15;Sipper;Gotham Knights;Nick Chubb;FLEX;NA;19,8;Jan;Ottakring Chababos;4988;00-0034791;Nick;Chubb;FLEX;867385478100488192;8
-2019;15;Sipper;Gotham Knights;Travis Kelce;TE;NA;14,2;Jan;Ottakring Chababos;1466;00-0030506;Travis;Kelce;TE;867385478100488192;8
-2019;16;Flo;Swiss Bombers;Aaron Jones;RB;NA;23;Sipper;Gotham Knights;4199;00-0033293;Aaron;Jones;RB;618949694634192896;4
-2019;16;Flo;Swiss Bombers;DEN;DEF;DEN;5;Sipper;Gotham Knights;DEN;NA;Dave;Caldwell;DEF;618949694634192896;4
-2019;16;Flo;Swiss Bombers;DeAndre Hopkins;WR;NA;2,3;Sipper;Gotham Knights;1426;00-0030564;DeAndre;Hopkins;WR2;618949694634192896;4
-2019;16;Flo;Swiss Bombers;George Kittle;TE;NA;12,9;Sipper;Gotham Knights;4217;00-0033288;George;Kittle;TE;618949694634192896;4
-2019;16;Flo;Swiss Bombers;Jason Myers;K;NA;7;Sipper;Gotham Knights;2747;00-0031492;Jason;Myers;K;618949694634192896;4
-2019;16;Flo;Swiss Bombers;Joe Mixon;FLEX;NA;7,3;Sipper;Gotham Knights;4018;00-0033897;Joe;Mixon;FLEX;618949694634192896;4
-2019;16;Flo;Swiss Bombers;Lamar Jackson;QB;NA;33,2;Sipper;Gotham Knights;4881;00-0034796;Lamar;Jackson;QB;618949694634192896;4
-2019;16;Flo;Swiss Bombers;Terry McLaurin;WR;NA;8,6;Sipper;Gotham Knights;5927;00-0035659;Terry;McLaurin;WR1;618949694634192896;4
-2019;16;Sipper;Gotham Knights;Adrian Peterson;RB;NA;10,5;Flo;Swiss Bombers;184;00-0025394;Adrian;Peterson;RB;867385478100488192;8
-2019;16;Sipper;Gotham Knights;Amari Cooper;WR;NA;2,4;Flo;Swiss Bombers;2309;00-0031544;Amari;Cooper;WR2;867385478100488192;8
-2019;16;Sipper;Gotham Knights;Jameis Winston;QB;NA;8,35;Flo;Swiss Bombers;2306;00-0031503;Jameis;Winston;QB;867385478100488192;8
-2019;16;Sipper;Gotham Knights;Keenan Allen;WR;NA;6,6;Flo;Swiss Bombers;1479;00-0030279;Keenan;Allen;WR1;867385478100488192;8
-2019;16;Sipper;Gotham Knights;Matt Gay;K;NA;9;Flo;Swiss Bombers;6083;00-0035269;Matt;Gay;K;867385478100488192;8
-2019;16;Sipper;Gotham Knights;NE;DEF;NE;5;Flo;Swiss Bombers;NE;NA;Dave;Caldwell;DEF;867385478100488192;8
-2019;16;Sipper;Gotham Knights;Nick Chubb;FLEX;NA;4,5;Flo;Swiss Bombers;4988;00-0034791;Nick;Chubb;FLEX;867385478100488192;8
-2019;16;Sipper;Gotham Knights;Travis Kelce;TE;NA;12,4;Flo;Swiss Bombers;1466;00-0030506;Travis;Kelce;TE;867385478100488192;8
-2020;15;Flo;Swiss Bombers;Adam Thielen;WR;NA;6,1;Sipper;Gotham Knights;1689;00-0030035;Adam;Thielen;WR2;618949694634192896;4
-2020;15;Flo;Swiss Bombers;Allen Robinson;WR;NA;8,3;Sipper;Gotham Knights;1992;00-0031428;Allen;Robinson;WR1;618949694634192896;4
-2020;15;Flo;Swiss Bombers;Alvin Kamara;RB;NA;14,4;Sipper;Gotham Knights;4035;00-0033906;Alvin;Kamara;RB;618949694634192896;4
-2020;15;Flo;Swiss Bombers;CLE;DEF;CLE;9;Sipper;Gotham Knights;CLE;NA;Dave;Caldwell;DEF;618949694634192896;4
-2020;15;Flo;Swiss Bombers;Kenyan Drake;FLEX;NA;4;Sipper;Gotham Knights;3242;00-0033118;Kenyan;Drake;FLEX;618949694634192896;4
-2020;15;Flo;Swiss Bombers;Lamar Jackson;QB;NA;29,65;Sipper;Gotham Knights;4881;00-0034796;Lamar;Jackson;QB;618949694634192896;4
-2020;15;Flo;Swiss Bombers;Rodrigo Blankenship;K;NA;9;Sipper;Gotham Knights;7062;00-0035849;Rodrigo;Blankenship;K;618949694634192896;4
-2020;15;Flo;Swiss Bombers;Travis Kelce;TE;NA;13,8;Sipper;Gotham Knights;1466;00-0030506;Travis;Kelce;TE;618949694634192896;4
-2020;15;Lukas;Peerli Bears;A.J. Brown;WR;NA;9,4;Matthias;Stadlauer Ghettoboys;5859;00-0035676;A.J.;Brown;WR2;300271201459122176;1
-2020;15;Lukas;Peerli Bears;Aaron Rodgers;QB;NA;14,75;Matthias;Stadlauer Ghettoboys;96;00-0023459;Aaron;Rodgers;QB;300271201459122176;1
-2020;15;Lukas;Peerli Bears;Austin Ekeler;FLEX;NA;7,9;Matthias;Stadlauer Ghettoboys;4663;00-0033699;Austin;Ekeler;FLEX;300271201459122176;1
-2020;15;Lukas;Peerli Bears;Calvin Ridley;WR;NA;21,3;Matthias;Stadlauer Ghettoboys;4981;00-0034837;Calvin;Ridley;WR1;300271201459122176;1
-2020;15;Lukas;Peerli Bears;Darren Waller;TE;NA;20;Matthias;Stadlauer Ghettoboys;2505;00-0031610;Darren;Waller;TE;300271201459122176;1
-2020;15;Lukas;Peerli Bears;Jonathan Taylor;RB;NA;14,5;Matthias;Stadlauer Ghettoboys;6813;00-0036223;Jonathan;Taylor;RB;300271201459122176;1
-2020;15;Lukas;Peerli Bears;LAR;DEF;LAR;3;Matthias;Stadlauer Ghettoboys;LAR;NA;Dave;Caldwell;DEF;300271201459122176;1
-2020;15;Lukas;Peerli Bears;Matt Gay;K;NA;8;Matthias;Stadlauer Ghettoboys;6083;00-0035269;Matt;Gay;K;300271201459122176;1
-2020;15;Matthias;Stadlauer Ghettoboys;BAL;DEF;BAL;11;Lukas;Peerli Bears;BAL;NA;Dave;Caldwell;DEF;788517875064360960;3
-2020;15;Matthias;Stadlauer Ghettoboys;Brandon Aiyuk;WR;NA;12,3;Lukas;Peerli Bears;6803;00-0036261;Brandon;Aiyuk;WR1;788517875064360960;3
-2020;15;Matthias;Stadlauer Ghettoboys;Cam Akers;RB;NA;6,2;Lukas;Peerli Bears;6938;00-0036414;Cam;Akers;RB;788517875064360960;3
-2020;15;Matthias;Stadlauer Ghettoboys;D'Andre Swift;FLEX;NA;15,2;Lukas;Peerli Bears;6790;00-0036275;D'Andre;Swift;FLEX;788517875064360960;3
-2020;15;Matthias;Stadlauer Ghettoboys;Davante Adams;WR;NA;4,2;Lukas;Peerli Bears;2133;00-0031381;Davante;Adams;WR2;788517875064360960;3
-2020;15;Matthias;Stadlauer Ghettoboys;Eric Ebron;TE;NA;0;Lukas;Peerli Bears;2118;00-0031387;Eric;Ebron;TE;788517875064360960;3
-2020;15;Matthias;Stadlauer Ghettoboys;Jason Sanders;K;NA;2;Lukas;Peerli Bears;5119;00-0034794;Jason;Sanders;K;788517875064360960;3
-2020;15;Matthias;Stadlauer Ghettoboys;Josh Allen;QB;NA;39,25;Lukas;Peerli Bears;4984;00-0034857;Josh;Allen;QB;788517875064360960;3
-2020;15;Sipper;Gotham Knights;Dalvin Cook;RB;NA;20,9;Flo;Swiss Bombers;4029;00-0033893;Dalvin;Cook;RB;867385478100488192;8
-2020;15;Sipper;Gotham Knights;Harrison Butker;K;NA;4;Flo;Swiss Bombers;4227;00-0033303;Harrison;Butker;K;867385478100488192;8
-2020;15;Sipper;Gotham Knights;Hunter Henry;TE;NA;11,5;Flo;Swiss Bombers;3214;00-0033090;Hunter;Henry;TE;867385478100488192;8
-2020;15;Sipper;Gotham Knights;Jared Goff;QB;NA;15,35;Flo;Swiss Bombers;3163;00-0033106;Jared;Goff;QB;867385478100488192;8
-2020;15;Sipper;Gotham Knights;Justin Jefferson;WR;NA;10,4;Flo;Swiss Bombers;6794;00-0036322;Justin;Jefferson;WR2;867385478100488192;8
-2020;15;Sipper;Gotham Knights;MIA;DEF;MIA;12;Flo;Swiss Bombers;MIA;NA;Dave;Caldwell;DEF;867385478100488192;8
-2020;15;Sipper;Gotham Knights;Nick Chubb;FLEX;NA;11,6;Flo;Swiss Bombers;4988;00-0034791;Nick;Chubb;FLEX;867385478100488192;8
-2020;15;Sipper;Gotham Knights;Robert Woods;WR;NA;14,6;Flo;Swiss Bombers;1352;00-0030431;Robert;Woods;WR1;867385478100488192;8
-2020;16;Lukas;Peerli Bears;A.J. Brown;WR;NA;4,3;Sipper;Gotham Knights;5859;00-0035676;A.J.;Brown;WR2;300271201459122176;1
-2020;16;Lukas;Peerli Bears;Aaron Rodgers;QB;NA;28,45;Sipper;Gotham Knights;96;00-0023459;Aaron;Rodgers;QB;300271201459122176;1
-2020;16;Lukas;Peerli Bears;Austin Ekeler;RB;NA;11,8;Sipper;Gotham Knights;4663;00-0033699;Austin;Ekeler;RB;300271201459122176;1
-2020;16;Lukas;Peerli Bears;BUF;DEF;BUF;7;Sipper;Gotham Knights;BUF;NA;Dave;Caldwell;DEF;300271201459122176;1
-2020;16;Lukas;Peerli Bears;Calvin Ridley;WR;NA;12,3;Sipper;Gotham Knights;4981;00-0034837;Calvin;Ridley;WR1;300271201459122176;1
-2020;16;Lukas;Peerli Bears;Darren Waller;TE;NA;11,2;Sipper;Gotham Knights;2505;00-0031610;Darren;Waller;TE;300271201459122176;1
-2020;16;Lukas;Peerli Bears;Ka'imi Fairbairn;K;NA;5;Sipper;Gotham Knights;3451;00-0032726;Ka'imi;Fairbairn;K;300271201459122176;1
-2020;16;Lukas;Peerli Bears;Miles Sanders;FLEX;NA;12,4;Sipper;Gotham Knights;6151;00-0035243;Miles;Sanders;FLEX;300271201459122176;1
-2020;16;Sipper;Gotham Knights;Dalvin Cook;RB;NA;12,5;Lukas;Peerli Bears;4029;00-0033893;Dalvin;Cook;RB;867385478100488192;8
-2020;16;Sipper;Gotham Knights;George Kittle;TE;NA;9,2;Lukas;Peerli Bears;4217;00-0033288;George;Kittle;TE;867385478100488192;8
-2020;16;Sipper;Gotham Knights;Harrison Butker;K;NA;6;Lukas;Peerli Bears;4227;00-0033303;Harrison;Butker;K;867385478100488192;8
-2020;16;Sipper;Gotham Knights;Jalen Hurts;QB;NA;16;Lukas;Peerli Bears;6904;00-0036389;Jalen;Hurts;QB;867385478100488192;8
-2020;16;Sipper;Gotham Knights;Justin Jefferson;WR;NA;8,5;Lukas;Peerli Bears;6794;00-0036322;Justin;Jefferson;WR1;867385478100488192;8
-2020;16;Sipper;Gotham Knights;MIA;DEF;MIA;6;Lukas;Peerli Bears;MIA;NA;Dave;Caldwell;DEF;867385478100488192;8
-2020;16;Sipper;Gotham Knights;Nick Chubb;FLEX;NA;11,6;Lukas;Peerli Bears;4988;00-0034791;Nick;Chubb;FLEX;867385478100488192;8
-2020;16;Sipper;Gotham Knights;Robert Woods;WR;NA;4,9;Lukas;Peerli Bears;1352;00-0030431;Robert;Woods;WR2;867385478100488192;8
-2021;16;Edin;Ottakringer Radler;Christian Kirk;WR;NA;4,8;Kracher;Penzinger Pornstars;4950;00-0034775;Christian;Kirk;WR3;788788865686233088;5
-2021;16;Edin;Ottakringer Radler;Clyde Edwards-Helaire;RB;NA;8,1;Kracher;Penzinger Pornstars;6820;00-0036360;Clyde;Edwards-Helaire;RB2;788788865686233088;5
-2021;16;Edin;Ottakringer Radler;Cooper Kupp;WR;NA;11,3;Kracher;Penzinger Pornstars;4039;00-0033908;Cooper;Kupp;WR1;788788865686233088;5
-2021;16;Edin;Ottakringer Radler;DK Metcalf;WR;NA;9,1;Kracher;Penzinger Pornstars;5846;00-0035640;DK;Metcalf;WR2;788788865686233088;5
-2021;16;Edin;Ottakringer Radler;Damien Harris;RB;NA;25,3;Kracher;Penzinger Pornstars;5890;00-0035657;Damien;Harris;RB1;788788865686233088;5
-2021;16;Edin;Ottakringer Radler;George Kittle;TE;NA;2,1;Kracher;Penzinger Pornstars;4217;00-0033288;George;Kittle;TE;788788865686233088;5
-2021;16;Edin;Ottakringer Radler;Greg Zuerlein;K;NA;8;Kracher;Penzinger Pornstars;1266;00-0029621;Greg;Zuerlein;K;788788865686233088;5
-2021;16;Edin;Ottakringer Radler;KC;DEF;KC;14;Kracher;Penzinger Pornstars;KC;NA;Dave;Caldwell;DEF;788788865686233088;5
-2021;16;Edin;Ottakringer Radler;Matthew Stafford;QB;NA;5,65;Kracher;Penzinger Pornstars;421;00-0026498;Matthew;Stafford;QB;788788865686233088;5
-2021;16;Flo;Swiss Bombers;Alexander Mattison;RB;NA;12;Lukas;Peerli Bears;5987;00-0034972;Alexander;Mattison;RB1;618949694634192896;4
-2021;16;Flo;Swiss Bombers;Amari Cooper;WR;NA;13,5;Lukas;Peerli Bears;2309;00-0031544;Amari;Cooper;WR2;618949694634192896;4
-2021;16;Flo;Swiss Bombers;Dallas Goedert;TE;NA;2,8;Lukas;Peerli Bears;5022;00-0034351;Dallas;Goedert;TE;618949694634192896;4
-2021;16;Flo;Swiss Bombers;Jalen Hurts;QB;NA;18,65;Lukas;Peerli Bears;6904;00-0036389;Jalen;Hurts;QB;618949694634192896;4
-2021;16;Flo;Swiss Bombers;Jaylen Waddle;WR;NA;14,2;Lukas;Peerli Bears;7526;00-0036613;Jaylen;Waddle;WR1;618949694634192896;4
-2021;16;Flo;Swiss Bombers;Justin Jefferson;WR;NA;11,6;Lukas;Peerli Bears;6794;00-0036322;Justin;Jefferson;WR3;618949694634192896;4
-2021;16;Flo;Swiss Bombers;Najee Harris;RB;NA;11;Lukas;Peerli Bears;7528;00-0036893;Najee;Harris;RB2;618949694634192896;4
-2021;16;Flo;Swiss Bombers;PHI;DEF;PHI;18;Lukas;Peerli Bears;PHI;NA;Dave;Caldwell;DEF;618949694634192896;4
-2021;16;Flo;Swiss Bombers;Younghoe Koo;K;NA;9;Lukas;Peerli Bears;4666;00-0033702;Younghoe;Koo;K;618949694634192896;4
-2021;16;Kracher;Penzinger Pornstars;Cordarrelle Patterson;RB;NA;6,3;Edin;Ottakringer Radler;1535;00-0030578;Cordarrelle;Patterson;RB2;499669068995883008;2
-2021;16;Kracher;Penzinger Pornstars;Davante Adams;WR;NA;21,4;Edin;Ottakringer Radler;2133;00-0031381;Davante;Adams;WR2;499669068995883008;2
-2021;16;Kracher;Penzinger Pornstars;Dawson Knox;TE;NA;6,1;Edin;Ottakringer Radler;5906;00-0035689;Dawson;Knox;TE;499669068995883008;2
-2021;16;Kracher;Penzinger Pornstars;Deebo Samuel;WR;NA;17,1;Edin;Ottakringer Radler;5872;00-0035719;Deebo;Samuel;WR3;499669068995883008;2
-2021;16;Kracher;Penzinger Pornstars;Michael Badgley;K;NA;7;Edin;Ottakringer Radler;5230;00-0034084;Michael;Badgley;K;499669068995883008;2
-2021;16;Kracher;Penzinger Pornstars;Patrick Mahomes;QB;NA;24,9;Edin;Ottakringer Radler;4046;00-0033873;Patrick;Mahomes;QB;499669068995883008;2
-2021;16;Kracher;Penzinger Pornstars;Ronald Jones;RB;NA;13,1;Edin;Ottakringer Radler;5052;00-0034816;Ronald;Jones;RB1;499669068995883008;2
-2021;16;Kracher;Penzinger Pornstars;TB;DEF;TB;18;Edin;Ottakringer Radler;TB;NA;Dave;Caldwell;DEF;499669068995883008;2
-2021;16;Kracher;Penzinger Pornstars;Tee Higgins;WR;NA;29,4;Edin;Ottakringer Radler;6801;00-0036410;Tee;Higgins;WR1;499669068995883008;2
-2021;16;Lukas;Peerli Bears;Aaron Rodgers;QB;NA;25;Flo;Swiss Bombers;96;00-0023459;Aaron;Rodgers;QB;300271201459122176;1
-2021;16;Lukas;Peerli Bears;Antonio Brown;WR;NA;10,1;Flo;Swiss Bombers;536;00-0027793;Antonio;Brown;WR2;300271201459122176;1
-2021;16;Lukas;Peerli Bears;CeeDee Lamb;WR;NA;6,4;Flo;Swiss Bombers;6786;00-0036358;CeeDee;Lamb;WR3;300271201459122176;1
-2021;16;Lukas;Peerli Bears;Jonathan Taylor;RB;NA;10,8;Flo;Swiss Bombers;6813;00-0036223;Jonathan;Taylor;RB2;300271201459122176;1
-2021;16;Lukas;Peerli Bears;Justin Jackson;RB;NA;23,2;Flo;Swiss Bombers;5131;00-0034440;Justin;Jackson;RB1;300271201459122176;1
-2021;16;Lukas;Peerli Bears;Justin Tucker;K;NA;3;Flo;Swiss Bombers;1264;00-0029597;Justin;Tucker;K;300271201459122176;1
-2021;16;Lukas;Peerli Bears;MIA;DEF;MIA;26;Flo;Swiss Bombers;MIA;NA;Dave;Caldwell;DEF;300271201459122176;1
-2021;16;Lukas;Peerli Bears;Mark Andrews;TE;NA;17,5;Flo;Swiss Bombers;5012;00-0034753;Mark;Andrews;TE;300271201459122176;1
-2021;16;Lukas;Peerli Bears;Stefon Diggs;WR;NA;13,5;Flo;Swiss Bombers;2449;00-0031588;Stefon;Diggs;WR1;300271201459122176;1
-2021;17;Kracher;Penzinger Pornstars;Austin Ekeler;RB;NA;16,2;Lukas;Peerli Bears;4663;00-0033699;Austin;Ekeler;RB1;499669068995883008;2
-2021;17;Kracher;Penzinger Pornstars;Davante Adams;WR;NA;18,6;Lukas;Peerli Bears;2133;00-0031381;Davante;Adams;WR1;499669068995883008;2
-2021;17;Kracher;Penzinger Pornstars;Dawson Knox;TE;NA;0;Lukas;Peerli Bears;5906;00-0035689;Dawson;Knox;TE;499669068995883008;2
-2021;17;Kracher;Penzinger Pornstars;Deebo Samuel;WR;NA;13,2;Lukas;Peerli Bears;5872;00-0035719;Deebo;Samuel;WR2;499669068995883008;2
-2021;17;Kracher;Penzinger Pornstars;Patrick Mahomes;QB;NA;25,45;Lukas;Peerli Bears;4046;00-0033873;Patrick;Mahomes;QB;499669068995883008;2
-2021;17;Kracher;Penzinger Pornstars;Ronald Jones;RB;NA;2,7;Lukas;Peerli Bears;5052;00-0034816;Ronald;Jones;RB2;499669068995883008;2
-2021;17;Kracher;Penzinger Pornstars;TB;DEF;TB;4;Lukas;Peerli Bears;TB;NA;Dave;Caldwell;DEF;499669068995883008;2
-2021;17;Kracher;Penzinger Pornstars;Tee Higgins;WR;NA;6,2;Lukas;Peerli Bears;6801;00-0036410;Tee;Higgins;WR3;499669068995883008;2
-2021;17;Kracher;Penzinger Pornstars;Tyler Bass;K;NA;3;Lukas;Peerli Bears;7042;00-0036162;Tyler;Bass;K;499669068995883008;2
-2021;17;Lukas;Peerli Bears;Aaron Rodgers;QB;NA;25,2;Kracher;Penzinger Pornstars;96;00-0023459;Aaron;Rodgers;QB;300271201459122176;1
-2021;17;Lukas;Peerli Bears;Antonio Brown;WR;NA;2,6;Kracher;Penzinger Pornstars;536;00-0027793;Antonio;Brown;WR3;300271201459122176;1
-2021;17;Lukas;Peerli Bears;CeeDee Lamb;WR;NA;5,1;Kracher;Penzinger Pornstars;6786;00-0036358;CeeDee;Lamb;WR1;300271201459122176;1
-2021;17;Lukas;Peerli Bears;Jonathan Taylor;RB;NA;16,4;Kracher;Penzinger Pornstars;6813;00-0036223;Jonathan;Taylor;RB1;300271201459122176;1
-2021;17;Lukas;Peerli Bears;MIA;DEF;MIA;0;Kracher;Penzinger Pornstars;MIA;NA;Dave;Caldwell;DEF;300271201459122176;1
-2021;17;Lukas;Peerli Bears;Mark Andrews;TE;NA;8,9;Kracher;Penzinger Pornstars;5012;00-0034753;Mark;Andrews;TE;300271201459122176;1
-2021;17;Lukas;Peerli Bears;Ryan Succop;K;NA;5;Kracher;Penzinger Pornstars;391;00-0026968;Ryan;Succop;K;300271201459122176;1
-2021;17;Lukas;Peerli Bears;Sony Michel;RB;NA;14,9;Kracher;Penzinger Pornstars;4962;00-0034845;Sony;Michel;RB2;300271201459122176;1
-2021;17;Lukas;Peerli Bears;Stefon Diggs;WR;NA;4,2;Kracher;Penzinger Pornstars;2449;00-0031588;Stefon;Diggs;WR2;300271201459122176;1
-2022;16;Flo;Swiss Bombers;Brett Maher;K;NA;12;Nici;Vienna Dabdubs;4958;00-0030332;Brett;Maher;K;618949694634192896;4
-2022;16;Flo;Swiss Bombers;CeeDee Lamb;WR;DAL;22;Nici;Vienna Dabdubs;6786;00-0036358;CeeDee;Lamb;WR1;618949694634192896;4
-2022;16;Flo;Swiss Bombers;DEN;DEF;DEN;-4;Nici;Vienna Dabdubs;DEN;NA;Dave;Caldwell;DEF;618949694634192896;4
-2022;16;Flo;Swiss Bombers;James Conner;RB;ARI;17;Nici;Vienna Dabdubs;4137;00-0033553;James;Conner;RB1;618949694634192896;4
-2022;16;Flo;Swiss Bombers;Jerry Jeudy;WR;CLE;11,7;Nici;Vienna Dabdubs;6783;00-0036407;Jerry;Jeudy;WR2;618949694634192896;4
-2022;16;Flo;Swiss Bombers;Kirk Cousins;QB;ATL;26,15;Nici;Vienna Dabdubs;1166;00-0029604;Kirk;Cousins;QB;618949694634192896;4
-2022;16;Flo;Swiss Bombers;Stefon Diggs;WR;HOU;2,6;Nici;Vienna Dabdubs;2449;00-0031588;Stefon;Diggs;WR3;618949694634192896;4
-2022;16;Flo;Swiss Bombers;T.J. Hockenson;TE;MIN;20,9;Nici;Vienna Dabdubs;5844;00-0035229;T.J.;Hockenson;TE;618949694634192896;4
-2022;16;Flo;Swiss Bombers;Travis Etienne;RB;JAX;11,2;Nici;Vienna Dabdubs;7543;00-0036973;Travis;Etienne;RB2;618949694634192896;4
-2022;16;Jan;Ottakringer Chababos;Amon-Ra St. Brown;WR;DET;7,6;Matthias;Kagraner Ghettoboys;7547;00-0036963;Amon-Ra;St. Brown;WR3;851836703332212736;7
-2022;16;Jan;Ottakringer Chababos;DK Metcalf;WR;SEA;8,1;Matthias;Kagraner Ghettoboys;5846;00-0035640;DK;Metcalf;WR2;851836703332212736;7
-2022;16;Jan;Ottakringer Chababos;Darren Waller;TE;NA;5,8;Matthias;Kagraner Ghettoboys;2505;00-0031610;Darren;Waller;TE;851836703332212736;7
-2022;16;Jan;Ottakringer Chababos;Geno Smith;QB;SEA;12,35;Matthias;Kagraner Ghettoboys;1373;00-0030565;Geno;Smith;QB;851836703332212736;7
-2022;16;Jan;Ottakringer Chababos;Justin Jefferson;WR;MIN;18,3;Matthias;Kagraner Ghettoboys;6794;00-0036322;Justin;Jefferson;WR1;851836703332212736;7
-2022;16;Jan;Ottakringer Chababos;Justin Tucker;K;BAL;3;Matthias;Kagraner Ghettoboys;1264;00-0029597;Justin;Tucker;K;851836703332212736;7
-2022;16;Jan;Ottakringer Chababos;Kenneth Walker;RB;SEA;10,5;Matthias;Kagraner Ghettoboys;8151;00-0038134;Kenneth;Walker;RB1;851836703332212736;7
-2022;16;Jan;Ottakringer Chababos;Nick Chubb;RB;CLE;10,2;Matthias;Kagraner Ghettoboys;4988;00-0034791;Nick;Chubb;RB2;851836703332212736;7
-2022;16;Jan;Ottakringer Chababos;TB;DEF;TB;8;Matthias;Kagraner Ghettoboys;TB;NA;Dave;Caldwell;DEF;851836703332212736;7
-2022;16;Matthias;Kagraner Ghettoboys;BUF;DEF;BUF;10;Jan;Ottakringer Chababos;BUF;NA;Dave;Caldwell;DEF;788517875064360960;3
-2022;16;Matthias;Kagraner Ghettoboys;Christian Watson;WR;GB;4,9;Jan;Ottakringer Chababos;8167;00-0038124;Christian;Watson;WR2;788517875064360960;3
-2022;16;Matthias;Kagraner Ghettoboys;DeAndre Hopkins;WR;TEN;0,4;Jan;Ottakringer Chababos;1426;00-0030564;DeAndre;Hopkins;WR3;788517875064360960;3
-2022;16;Matthias;Kagraner Ghettoboys;Justin Fields;QB;PIT;10,05;Jan;Ottakringer Chababos;7591;00-0036945;Justin;Fields;QB;788517875064360960;3
-2022;16;Matthias;Kagraner Ghettoboys;Rhamondre Stevenson;RB;NE;0,3;Jan;Ottakringer Chababos;7611;00-0036875;Rhamondre;Stevenson;RB2;788517875064360960;3
-2022;16;Matthias;Kagraner Ghettoboys;Robbie Gould;K;NA;8;Jan;Ottakringer Chababos;49;00-0023252;Robbie;Gould;K;788517875064360960;3
-2022;16;Matthias;Kagraner Ghettoboys;Taysom Hill;TE;NO;10,6;Jan;Ottakringer Chababos;4381;00-0033357;Taysom;Hill;TE;788517875064360960;3
-2022;16;Matthias;Kagraner Ghettoboys;Terry McLaurin;WR;WAS;12,7;Jan;Ottakringer Chababos;5927;00-0035659;Terry;McLaurin;WR1;788517875064360960;3
-2022;16;Matthias;Kagraner Ghettoboys;Tony Pollard;RB;TEN;8;Jan;Ottakringer Chababos;5967;00-0035261;Tony;Pollard;RB1;788517875064360960;3
-2022;16;Nici;Vienna Dabdubs;Aaron Jones;RB;MIN;3,4;Flo;Swiss Bombers;4199;00-0033293;Aaron;Jones;RB2;832652919135375360;6
-2022;16;Nici;Vienna Dabdubs;Alvin Kamara;RB;NO;16;Flo;Swiss Bombers;4035;00-0033906;Alvin;Kamara;RB1;832652919135375360;6
-2022;16;Nici;Vienna Dabdubs;BAL;DEF;BAL;8;Flo;Swiss Bombers;BAL;NA;Dave;Caldwell;DEF;832652919135375360;6
-2022;16;Nici;Vienna Dabdubs;Gardner Minshew;QB;LV;24,25;Flo;Swiss Bombers;6011;00-0035289;Gardner;Minshew;QB;832652919135375360;6
-2022;16;Nici;Vienna Dabdubs;Harrison Butker;K;KC;6;Flo;Swiss Bombers;4227;00-0033303;Harrison;Butker;K;832652919135375360;6
-2022;16;Nici;Vienna Dabdubs;Keenan Allen;WR;CHI;10,4;Flo;Swiss Bombers;1479;00-0030279;Keenan;Allen;WR1;832652919135375360;6
-2022;16;Nici;Vienna Dabdubs;Michael Pittman;WR;IND;3,9;Flo;Swiss Bombers;6819;00-0036252;Michael;Pittman;WR3;832652919135375360;6
-2022;16;Nici;Vienna Dabdubs;Pat Freiermuth;TE;PIT;6,6;Flo;Swiss Bombers;7600;00-0036894;Pat;Freiermuth;TE;832652919135375360;6
-2022;16;Nici;Vienna Dabdubs;Tyreek Hill;WR;MIA;10,3;Flo;Swiss Bombers;3321;00-0033040;Tyreek;Hill;WR2;832652919135375360;6
-2022;17;Flo;Swiss Bombers;Brett Maher;K;NA;8;Jan;Ottakringer Chababos;4958;00-0030332;Brett;Maher;K;618949694634192896;4
-2022;17;Flo;Swiss Bombers;CeeDee Lamb;WR;DAL;10;Jan;Ottakringer Chababos;6786;00-0036358;CeeDee;Lamb;WR1;618949694634192896;4
-2022;17;Flo;Swiss Bombers;James Conner;RB;ARI;11;Jan;Ottakringer Chababos;4137;00-0033553;James;Conner;RB2;618949694634192896;4
-2022;17;Flo;Swiss Bombers;Jerry Jeudy;WR;CLE;3,8;Jan;Ottakringer Chababos;6783;00-0036407;Jerry;Jeudy;WR2;618949694634192896;4
-2022;17;Flo;Swiss Bombers;NE;DEF;NE;11;Jan;Ottakringer Chababos;NE;NA;Dave;Caldwell;DEF;618949694634192896;4
-2022;17;Flo;Swiss Bombers;Stefon Diggs;WR;HOU;2,6;Jan;Ottakringer Chababos;2449;00-0031588;Stefon;Diggs;WR3;618949694634192896;4
-2022;17;Flo;Swiss Bombers;T.J. Hockenson;TE;MIN;5,9;Jan;Ottakringer Chababos;5844;00-0035229;T.J.;Hockenson;TE;618949694634192896;4
-2022;17;Flo;Swiss Bombers;Travis Etienne;RB;JAX;19;Jan;Ottakringer Chababos;7543;00-0036973;Travis;Etienne;RB1;618949694634192896;4
-2022;17;Flo;Swiss Bombers;Trevor Lawrence;QB;JAX;4;Jan;Ottakringer Chababos;7523;00-0036971;Trevor;Lawrence;QB;618949694634192896;4
-2022;17;Jan;Ottakringer Chababos;ATL;DEF;ATL;4;Flo;Swiss Bombers;ATL;NA;Dave;Caldwell;DEF;851836703332212736;7
-2022;17;Jan;Ottakringer Chababos;Amon-Ra St. Brown;WR;DET;6,2;Flo;Swiss Bombers;7547;00-0036963;Amon-Ra;St. Brown;WR1;851836703332212736;7
-2022;17;Jan;Ottakringer Chababos;DK Metcalf;WR;SEA;0,3;Flo;Swiss Bombers;5846;00-0035640;DK;Metcalf;WR3;851836703332212736;7
-2022;17;Jan;Ottakringer Chababos;Darren Waller;TE;NA;12,2;Flo;Swiss Bombers;2505;00-0031610;Darren;Waller;TE;851836703332212736;7
-2022;17;Jan;Ottakringer Chababos;Geno Smith;QB;SEA;16,95;Flo;Swiss Bombers;1373;00-0030565;Geno;Smith;QB;851836703332212736;7
-2022;17;Jan;Ottakringer Chababos;Justin Jefferson;WR;MIN;1,5;Flo;Swiss Bombers;6794;00-0036322;Justin;Jefferson;WR2;851836703332212736;7
-2022;17;Jan;Ottakringer Chababos;Justin Tucker;K;BAL;7;Flo;Swiss Bombers;1264;00-0029597;Justin;Tucker;K;851836703332212736;7
-2022;17;Jan;Ottakringer Chababos;Kenneth Walker;RB;SEA;14,2;Flo;Swiss Bombers;8151;00-0038134;Kenneth;Walker;RB1;851836703332212736;7
-2022;17;Jan;Ottakringer Chababos;Nick Chubb;RB;CLE;11,6;Flo;Swiss Bombers;4988;00-0034791;Nick;Chubb;RB2;851836703332212736;7
-2023;16;Edin;Mexican Whalesharks;Brock Purdy;QB;SF;-1,05;Jan;Ottakringer Chababos;8183;00-0037834;Brock;Purdy;QB;788788865686233088;5
-2023;16;Edin;Mexican Whalesharks;Calvin Ridley;WR;TEN;17,8;Jan;Ottakringer Chababos;4981;00-0034837;Calvin;Ridley;WR2;788788865686233088;5
-2023;16;Edin;Mexican Whalesharks;CeeDee Lamb;WR;DAL;18,2;Jan;Ottakringer Chababos;6786;00-0036358;CeeDee;Lamb;WR1;788788865686233088;5
-2023;16;Edin;Mexican Whalesharks;David Njoku;TE;CLE;9,4;Jan;Ottakringer Chababos;4033;00-0033885;David;Njoku;TE;788788865686233088;5
-2023;16;Edin;Mexican Whalesharks;Deebo Samuel;WR;SF;5,4;Jan;Ottakringer Chababos;5872;00-0035719;Deebo;Samuel;WR3;788788865686233088;5
-2023;16;Edin;Mexican Whalesharks;Devin Singletary;RB;NYG;6,3;Jan;Ottakringer Chababos;6130;00-0035250;Devin;Singletary;RB1;788788865686233088;5
-2023;16;Edin;Mexican Whalesharks;Devon Achane;RB;MIA;3,1;Jan;Ottakringer Chababos;9226;00-0039040;Devon;Achane;RB2;788788865686233088;5
-2023;16;Edin;Mexican Whalesharks;PHI;DEF;PHI;4;Jan;Ottakringer Chababos;PHI;NA;Dave;Caldwell;DEF;788788865686233088;5
-2023;16;Edin;Mexican Whalesharks;Tyler Bass;K;BUF;4;Jan;Ottakringer Chababos;7042;00-0036162;Tyler;Bass;K;788788865686233088;5
-2023;16;Jan;Ottakringer Chababos;Alvin Kamara;RB;NO;3,5;Edin;Mexican Whalesharks;4035;00-0033906;Alvin;Kamara;RB2;851836703332212736;7
-2023;16;Jan;Ottakringer Chababos;Cooper Kupp;WR;LAR;4,9;Edin;Mexican Whalesharks;4039;00-0033908;Cooper;Kupp;WR3;851836703332212736;7
-2023;16;Jan;Ottakringer Chababos;DAL;DEF;DAL;1;Edin;Mexican Whalesharks;DAL;NA;Dave;Caldwell;DEF;851836703332212736;7
-2023;16;Jan;Ottakringer Chababos;Dak Prescott;QB;DAL;18,15;Edin;Mexican Whalesharks;3294;00-0033077;Dak;Prescott;QB;851836703332212736;7
-2023;16;Jan;Ottakringer Chababos;George Kittle;TE;SF;12,6;Edin;Mexican Whalesharks;4217;00-0033288;George;Kittle;TE;851836703332212736;7
-2023;16;Jan;Ottakringer Chababos;Jonathan Taylor;RB;IND;9,3;Edin;Mexican Whalesharks;6813;00-0036223;Jonathan;Taylor;RB1;851836703332212736;7
-2023;16;Jan;Ottakringer Chababos;Justin Jefferson;WR;MIN;19,1;Edin;Mexican Whalesharks;6794;00-0036322;Justin;Jefferson;WR1;851836703332212736;7
-2023;16;Jan;Ottakringer Chababos;Justin Tucker;K;BAL;9;Edin;Mexican Whalesharks;1264;00-0029597;Justin;Tucker;K;851836703332212736;7
-2023;16;Jan;Ottakringer Chababos;Rashee Rice;WR;KC;5,7;Edin;Mexican Whalesharks;10229;00-0039067;Rashee;Rice;WR2;851836703332212736;7
-2023;16;Lukas;Peerli Bears;A.J. Brown;WR;PHI;8;Sipper;Gotham Knights;5859;00-0035676;A.J.;Brown;WR2;300271201459122176;1
-2023;16;Lukas;Peerli Bears;Bijan Robinson;RB;ATL;12,2;Sipper;Gotham Knights;9509;00-0038542;Bijan;Robinson;RB1;300271201459122176;1
-2023;16;Lukas;Peerli Bears;Brandon Aubrey;K;DAL;7;Sipper;Gotham Knights;11533;00-0037692;Brandon;Aubrey;K;300271201459122176;1
-2023;16;Lukas;Peerli Bears;DEN;DEF;DEN;5;Sipper;Gotham Knights;DEN;NA;Dave;Caldwell;DEF;300271201459122176;1
-2023;16;Lukas;Peerli Bears;Jalen Hurts;QB;PHI;24,45;Sipper;Gotham Knights;6904;00-0036389;Jalen;Hurts;QB;300271201459122176;1
-2023;16;Lukas;Peerli Bears;James Cook;RB;BUF;4;Sipper;Gotham Knights;8138;00-0037248;James;Cook;RB2;300271201459122176;1
-2023;16;Lukas;Peerli Bears;Jordan Addison;WR;MIN;0,2;Sipper;Gotham Knights;9756;00-0038994;Jordan;Addison;WR3;300271201459122176;1
-2023;16;Lukas;Peerli Bears;Puka Nacua;WR;LAR;23;Sipper;Gotham Knights;9493;00-0039075;Puka;Nacua;WR1;300271201459122176;1
-2023;16;Lukas;Peerli Bears;Travis Kelce;TE;KC;4,4;Sipper;Gotham Knights;1466;00-0030506;Travis;Kelce;TE;300271201459122176;1
-2023;16;Sipper;Gotham Knights;Brandon McManus;K;NA;0;Lukas;Peerli Bears;1433;00-0029822;Brandon;McManus;K;867385478100488192;8
-2023;16;Sipper;Gotham Knights;Davante Adams;WR;LV;0,4;Lukas;Peerli Bears;2133;00-0031381;Davante;Adams;WR3;867385478100488192;8
-2023;16;Sipper;Gotham Knights;Isaiah Likely;TE;BAL;5,6;Lukas;Peerli Bears;8131;00-0037838;Isaiah;Likely;TE;867385478100488192;8
-2023;16;Sipper;Gotham Knights;Josh Allen;QB;BUF;24,35;Lukas;Peerli Bears;4984;00-0034857;Josh;Allen;QB;867385478100488192;8
-2023;16;Sipper;Gotham Knights;Josh Palmer;WR;LAC;4,7;Lukas;Peerli Bears;7670;00-0036988;Josh;Palmer;WR2;867385478100488192;8
-2023;16;Sipper;Gotham Knights;Kyren Williams;RB;LAR;15,4;Lukas;Peerli Bears;8150;00-0037840;Kyren;Williams;RB1;867385478100488192;8
-2023;16;Sipper;Gotham Knights;Raheem Mostert;RB;MIA;10;Lukas;Peerli Bears;2749;00-0031687;Raheem;Mostert;RB2;867385478100488192;8
-2023;16;Sipper;Gotham Knights;Tyreek Hill;WR;MIA;9,9;Lukas;Peerli Bears;3321;00-0033040;Tyreek;Hill;WR1;867385478100488192;8
-2023;16;Sipper;Gotham Knights;WAS;DEF;WAS;3;Lukas;Peerli Bears;WAS;NA;Dave;Caldwell;DEF;867385478100488192;8
-2023;17;Jan;Ottakringer Chababos;Cooper Kupp;WR;LAR;7,7;Lukas;Peerli Bears;4039;00-0033908;Cooper;Kupp;WR2;851836703332212736;7
-2023;17;Jan;Ottakringer Chababos;DAL;DEF;DAL;6;Lukas;Peerli Bears;DAL;NA;Dave;Caldwell;DEF;851836703332212736;7
-2023;17;Jan;Ottakringer Chababos;Dak Prescott;QB;DAL;21,75;Lukas;Peerli Bears;3294;00-0033077;Dak;Prescott;QB;851836703332212736;7
-2023;17;Jan;Ottakringer Chababos;George Kittle;TE;SF;2,9;Lukas;Peerli Bears;4217;00-0033288;George;Kittle;TE;851836703332212736;7
-2023;17;Jan;Ottakringer Chababos;Jonathan Taylor;RB;IND;15,4;Lukas;Peerli Bears;6813;00-0036223;Jonathan;Taylor;RB1;851836703332212736;7
-2023;17;Jan;Ottakringer Chababos;Justin Jefferson;WR;MIN;5,9;Lukas;Peerli Bears;6794;00-0036322;Justin;Jefferson;WR3;851836703332212736;7
-2023;17;Jan;Ottakringer Chababos;Justin Tucker;K;BAL;8;Lukas;Peerli Bears;1264;00-0029597;Justin;Tucker;K;851836703332212736;7
-2023;17;Jan;Ottakringer Chababos;Kenneth Walker;RB;SEA;12,5;Lukas;Peerli Bears;8151;00-0038134;Kenneth;Walker;RB2;851836703332212736;7
-2023;17;Jan;Ottakringer Chababos;Zay Flowers;WR;BAL;15,6;Lukas;Peerli Bears;9997;00-0039064;Zay;Flowers;WR1;851836703332212736;7
-2023;17;Lukas;Peerli Bears;A.J. Brown;WR;PHI;5,3;Jan;Ottakringer Chababos;5859;00-0035676;A.J.;Brown;WR3;300271201459122176;1
-2023;17;Lukas;Peerli Bears;Bijan Robinson;RB;ATL;8,6;Jan;Ottakringer Chababos;9509;00-0038542;Bijan;Robinson;RB1;300271201459122176;1
-2023;17;Lukas;Peerli Bears;Brandon Aubrey;K;DAL;9;Jan;Ottakringer Chababos;11533;00-0037692;Brandon;Aubrey;K;300271201459122176;1
-2023;17;Lukas;Peerli Bears;CLE;DEF;CLE;13;Jan;Ottakringer Chababos;CLE;NA;Dave;Caldwell;DEF;300271201459122176;1
-2023;17;Lukas;Peerli Bears;Jalen Hurts;QB;PHI;22,85;Jan;Ottakringer Chababos;6904;00-0036389;Jalen;Hurts;QB;300271201459122176;1
-2023;17;Lukas;Peerli Bears;James Cook;RB;BUF;4,4;Jan;Ottakringer Chababos;8138;00-0037248;James;Cook;RB2;300271201459122176;1
-2023;17;Lukas;Peerli Bears;Puka Nacua;WR;LAR;13,7;Jan;Ottakringer Chababos;9493;00-0039075;Puka;Nacua;WR1;300271201459122176;1
-2023;17;Lukas;Peerli Bears;Terry McLaurin;WR;WAS;11,1;Jan;Ottakringer Chababos;5927;00-0035659;Terry;McLaurin;WR2;300271201459122176;1
-2023;17;Lukas;Peerli Bears;Travis Kelce;TE;KC;1,6;Jan;Ottakringer Chababos;1466;00-0030506;Travis;Kelce;TE;300271201459122176;1
-2024;16;Lukas;Peerli Bears;Patrick Mahomes;QB;KC;25,3;Matthias;Kagraner Ghettoboys;4046;00-0033873;Patrick;Mahomes;QB;300271201459122176;1
-2024;16;Lukas;Peerli Bears;James Conner;RB;ARI;21,6;Matthias;Kagraner Ghettoboys;4137;00-0033553;James;Conner;RB1;300271201459122176;1
-2024;16;Lukas;Peerli Bears;Kyren Williams;RB;LAR;17,9;Matthias;Kagraner Ghettoboys;8150;00-0037840;Kyren;Williams;RB2;300271201459122176;1
-2024;16;Lukas;Peerli Bears;Ladd McConkey;WR;LAC;8,7;Matthias;Kagraner Ghettoboys;11635;00-0039915;Ladd;McConkey;WR1;300271201459122176;1
-2024;16;Lukas;Peerli Bears;Nico Collins;WR;HOU;6;Matthias;Kagraner Ghettoboys;7569;00-0036554;Nico;Collins;WR2;300271201459122176;1
-2024;16;Lukas;Peerli Bears;Cooper Kupp;WR;SEA;2,4;Matthias;Kagraner Ghettoboys;4039;00-0033908;Cooper;Kupp;WR3;300271201459122176;1
-2024;16;Lukas;Peerli Bears;Trey McBride;TE;ARI;2;Matthias;Kagraner Ghettoboys;8130;00-0037744;Trey;McBride;TE;300271201459122176;1
-2024;16;Lukas;Peerli Bears;Tyler Bass;K;BUF;7;Matthias;Kagraner Ghettoboys;7042;00-0036162;Tyler;Bass;K;300271201459122176;1
-2024;16;Lukas;Peerli Bears;GB;DEF;GB;17;Matthias;Kagraner Ghettoboys;GB;NA;Green Bay;Packers;DEF;300271201459122176;1
-2024;16;Matthias;Kagraner Ghettoboys;Josh Allen;QB;BUF;11,7;Lukas;Peerli Bears;4984;00-0034857;Josh;Allen;QB;788517875064360960;3
-2024;16;Matthias;Kagraner Ghettoboys;Josh Jacobs;RB;GB;15,7;Lukas;Peerli Bears;5850;00-0035700;Josh;Jacobs;RB1;788517875064360960;3
-2024;16;Matthias;Kagraner Ghettoboys;Rico Dowdle;RB;CAR;5,1;Lukas;Peerli Bears;7021;00-0036139;Rico;Dowdle;RB2;788517875064360960;3
-2024;16;Matthias;Kagraner Ghettoboys;Justin Jefferson;WR;MIN;24,4;Lukas;Peerli Bears;6794;00-0036322;Justin;Jefferson;WR1;788517875064360960;3
-2024;16;Matthias;Kagraner Ghettoboys;Davante Adams;WR;LAR;11,8;Lukas;Peerli Bears;2133;00-0031381;Davante;Adams;WR2;788517875064360960;3
-2024;16;Matthias;Kagraner Ghettoboys;Jerry Jeudy;WR;CLE;2;Lukas;Peerli Bears;6783;00-0036407;Jerry;Jeudy;WR3;788517875064360960;3
-2024;16;Matthias;Kagraner Ghettoboys;George Kittle;TE;SF;10,6;Lukas;Peerli Bears;4217;00-0033288;George;Kittle;TE;788517875064360960;3
-2024;16;Matthias;Kagraner Ghettoboys;Chris Boswell;K;PIT;6;Lukas;Peerli Bears;1945;00-0031136;Chris;Boswell;K;788517875064360960;3
-2024;16;Matthias;Kagraner Ghettoboys;CIN;DEF;CIN;18;Lukas;Peerli Bears;CIN;NA;Cincinnati;Bengals;DEF;788517875064360960;3
-2024;16;Flo;Swiss Bombers;Joe Burrow;QB;CIN;22,5;Edin;Mexican Whalesharks;6770;00-0036442;Joe;Burrow;QB;618949694634192896;4
-2024;16;Flo;Swiss Bombers;Saquon Barkley;RB;PHI;24;Edin;Mexican Whalesharks;4866;00-0034844;Saquon;Barkley;RB1;618949694634192896;4
-2024;16;Flo;Swiss Bombers;Devon Achane;RB;MIA;24;Edin;Mexican Whalesharks;9226;00-0039040;Devon;Achane;RB2;618949694634192896;4
-2024;16;Flo;Swiss Bombers;Amon-Ra St. Brown;WR;DET;12;Edin;Mexican Whalesharks;7547;00-0036963;Amon-Ra;St. Brown;WR1;618949694634192896;4
-2024;16;Flo;Swiss Bombers;DJ Moore;WR;CHI;7;Edin;Mexican Whalesharks;4983;00-0034827;DJ;Moore;WR2;618949694634192896;4
-2024;16;Flo;Swiss Bombers;Malik Nabers;WR;NYG;6,8;Edin;Mexican Whalesharks;11632;00-0039337;Malik;Nabers;WR3;618949694634192896;4
-2024;16;Flo;Swiss Bombers;Sam LaPorta;TE;DET;9,3;Edin;Mexican Whalesharks;10859;00-0039065;Sam;LaPorta;TE;618949694634192896;4
-2024;16;Flo;Swiss Bombers;Cameron Dicker;K;LAC;8;Edin;Mexican Whalesharks;8259;00-0037224;Cameron;Dicker;K;618949694634192896;4
-2024;16;Flo;Swiss Bombers;DET;DEF;DET;7;Edin;Mexican Whalesharks;DET;NA;Detroit;Lions;DEF;618949694634192896;4
-2024;16;Edin;Mexican Whalesharks;Lamar Jackson;QB;BAL;23,55;Flo;Swiss Bombers;4881;00-0034796;Lamar;Jackson;QB;788788865686233088;5
-2024;16;Edin;Mexican Whalesharks;Joe Mixon;RB;HOU;7,1;Flo;Swiss Bombers;4018;00-0033897;Joe;Mixon;RB1;788788865686233088;5
-2024;16;Edin;Mexican Whalesharks;Tony Pollard;RB;TEN;6;Flo;Swiss Bombers;5967;00-0035261;Tony;Pollard;RB2;788788865686233088;5
-2024;16;Edin;Mexican Whalesharks;CeeDee Lamb;WR;DAL;10,5;Flo;Swiss Bombers;6786;00-0036358;CeeDee;Lamb;WR1;788788865686233088;5
-2024;16;Edin;Mexican Whalesharks;Puka Nacua;WR;LAR;5,6;Flo;Swiss Bombers;9493;00-0039075;Puka;Nacua;WR2;788788865686233088;5
-2024;16;Edin;Mexican Whalesharks;DeVonta Smith;WR;PHI;5,1;Flo;Swiss Bombers;7525;00-0036912;DeVonta;Smith;WR3;788788865686233088;5
-2024;16;Edin;Mexican Whalesharks;Zach Ertz;TE;WAS;1,2;Flo;Swiss Bombers;1339;00-0030061;Zach;Ertz;TE;788788865686233088;5
-2024;16;Edin;Mexican Whalesharks;Wil Lutz;K;DEN;10;Flo;Swiss Bombers;3678;00-0032569;Wil;Lutz;K;788788865686233088;5
-2024;16;Edin;Mexican Whalesharks;BUF;DEF;BUF;13;Flo;Swiss Bombers;BUF;NA;Buffalo;Bills;DEF;788788865686233088;5
-2024;17;Lukas;Peerli Bears;Jayden Daniels;QB;WAS;31,05;Flo;Swiss Bombers;11566;00-0039910;Jayden;Daniels;QB;300271201459122176;1
-2024;17;Lukas;Peerli Bears;Kyren Williams;RB;LAR;12,2;Flo;Swiss Bombers;8150;00-0037840;Kyren;Williams;RB1;300271201459122176;1
-2024;17;Lukas;Peerli Bears;Zach Charbonnet;RB;SEA;7,6;Flo;Swiss Bombers;9753;00-0039165;Zach;Charbonnet;RB2;300271201459122176;1
-2024;17;Lukas;Peerli Bears;Ladd McConkey;WR;LAC;19,4;Flo;Swiss Bombers;11635;00-0039915;Ladd;McConkey;WR1;300271201459122176;1
-2024;17;Lukas;Peerli Bears;Jameson Williams;WR;DET;17,5;Flo;Swiss Bombers;8148;00-0037240;Jameson;Williams;WR2;300271201459122176;1
-2024;17;Lukas;Peerli Bears;Nico Collins;WR;HOU;5,9;Flo;Swiss Bombers;7569;00-0036554;Nico;Collins;WR3;300271201459122176;1
-2024;17;Lukas;Peerli Bears;Trey McBride;TE;ARI;17,3;Flo;Swiss Bombers;8130;00-0037744;Trey;McBride;TE;300271201459122176;1
-2024;17;Lukas;Peerli Bears;Jake Bates;K;DET;7;Flo;Swiss Bombers;11539;00-0039172;Jake;Bates;K;300271201459122176;1
-2024;17;Lukas;Peerli Bears;PHI;DEF;PHI;18;Flo;Swiss Bombers;PHI;NA;Philadelphia;Eagles;DEF;300271201459122176;1
-2024;17;Flo;Swiss Bombers;Joe Burrow;QB;CIN;36,1;Lukas;Peerli Bears;6770;00-0036442;Joe;Burrow;QB;618949694634192896;4
-2024;17;Flo;Swiss Bombers;Saquon Barkley;RB;PHI;16,9;Lukas;Peerli Bears;4866;00-0034844;Saquon;Barkley;RB1;618949694634192896;4
-2024;17;Flo;Swiss Bombers;Devon Achane;RB;MIA;3,8;Lukas;Peerli Bears;9226;00-0039040;Devon;Achane;RB2;618949694634192896;4
-2024;17;Flo;Swiss Bombers;Amon-Ra St. Brown;WR;DET;11;Lukas;Peerli Bears;7547;00-0036963;Amon-Ra;St. Brown;WR1;618949694634192896;4
-2024;17;Flo;Swiss Bombers;DJ Moore;WR;CHI;6,2;Lukas;Peerli Bears;4983;00-0034827;DJ;Moore;WR2;618949694634192896;4
-2024;17;Flo;Swiss Bombers;Keenan Allen;WR;NA;2,5;Lukas;Peerli Bears;1479;00-0030279;Keenan;Allen;WR3;618949694634192896;4
-2024;17;Flo;Swiss Bombers;Sam LaPorta;TE;DET;11,4;Lukas;Peerli Bears;10859;00-0039065;Sam;LaPorta;TE;618949694634192896;4
-2024;17;Flo;Swiss Bombers;Joshua Karty;K;LAR;6;Lukas;Peerli Bears;11789;00-0039750;Joshua;Karty;K;618949694634192896;4
-2024;17;Flo;Swiss Bombers;MIA;DEF;MIA;12;Lukas;Peerli Bears;MIA;NA;Miami;Dolphins;DEF;618949694634192896;4
+year,week,name,full_team_name,full_name,position,team,starter_points,name.gegner,full_team_name.gegner,starter_id,gsis_id,first_name,last_name,roster_position,user_id,roster_id
+2016,15,Flo,Allahu Akbar Bombers,ATL,DEF,ATL,14,Lukas,Vienna Peerfects,ATL,,Dave,Caldwell,DEF,618949694634192896,4
+2016,15,Flo,Allahu Akbar Bombers,Aaron Rodgers,QB,GB,10.5,Lukas,Vienna Peerfects,96,00-0023459,Aaron,Rodgers,QB,618949694634192896,4
+2016,15,Flo,Allahu Akbar Bombers,Davante Adams,WR,GB,2.5,Lukas,Vienna Peerfects,2133,00-0031381,Davante,Adams,WR2,618949694634192896,4
+2016,15,Flo,Allahu Akbar Bombers,David Johnson,RB,ARI,20.8,Lukas,Vienna Peerfects,2391,00-0032187,David,Johnson,RB,618949694634192896,4
+2016,15,Flo,Allahu Akbar Bombers,Jimmy Graham,TE,SEA,3.1,Lukas,Vienna Peerfects,616,00-0027696,Jimmy,Graham,TE,618949694634192896,4
+2016,15,Flo,Allahu Akbar Bombers,LeSean McCoy,FLEX,BUF,26.9,Lukas,Vienna Peerfects,676,00-0027029,LeSean,McCoy,FLEX,618949694634192896,4
+2016,15,Flo,Allahu Akbar Bombers,Matt Bryant,K,ATL,14,Lukas,Vienna Peerfects,127,00-0020578,Matt,Bryant,K,618949694634192896,4
+2016,15,Flo,Allahu Akbar Bombers,T.Y. Hilton,WR,IND,4.5,Lukas,Vienna Peerfects,1110,00-0029608,T.Y.,Hilton,WR1,618949694634192896,4
+2016,15,Kracher,Vienna Porn Legends,Dak Prescott,QB,DAL,17.95,Sipper,Gotham Knights,3294,00-0033077,Dak,Prescott,QB,499669068995883008,2
+2016,15,Kracher,Vienna Porn Legends,Demaryius Thomas,WR,DEN,9.1,Sipper,Gotham Knights,560,00-0027874,Demaryius,Thomas,WR2,499669068995883008,2
+2016,15,Kracher,Vienna Porn Legends,Ezekiel Elliott,RB,DAL,22.8,Sipper,Gotham Knights,3164,00-0033045,Ezekiel,Elliott,RB,499669068995883008,2
+2016,15,Kracher,Vienna Porn Legends,Justin Tucker,K,BAL,12,Sipper,Gotham Knights,1264,00-0029597,Justin,Tucker,K,499669068995883008,2
+2016,15,Kracher,Vienna Porn Legends,Kyle Rudolph,TE,MIN,9.7,Sipper,Gotham Knights,943,00-0027981,Kyle,Rudolph,TE,499669068995883008,2
+2016,15,Kracher,Vienna Porn Legends,Latavius Murray,FLEX,LV,4.2,Sipper,Gotham Knights,1476,00-0030513,Latavius,Murray,FLEX,499669068995883008,2
+2016,15,Kracher,Vienna Porn Legends,Odell Beckham,WR,NYG,12.3,Sipper,Gotham Knights,2078,00-0031235,Odell,Beckham,WR1,499669068995883008,2
+2016,15,Kracher,Vienna Porn Legends,SEA,DEF,SEA,19,Sipper,Gotham Knights,SEA,,Dave,Caldwell,DEF,499669068995883008,2
+2016,15,Lukas,Vienna Peerfects,Carlos Hyde,RB,SF,3.7,Flo,Allahu Akbar Bombers,2257,00-0031045,Carlos,Hyde,RB,300271201459122176,1
+2016,15,Lukas,Vienna Peerfects,Dan Bailey,K,DAL,14,Flo,Allahu Akbar Bombers,899,00-0028660,Dan,Bailey,K,300271201459122176,1
+2016,15,Lukas,Vienna Peerfects,Doug Baldwin,WR,SEA,8.5,Flo,Allahu Akbar Bombers,988,00-0028434,Doug,Baldwin,WR1,300271201459122176,1
+2016,15,Lukas,Vienna Peerfects,Jeremy Hill,FLEX,CIN,10.1,Flo,Allahu Akbar Bombers,1892,00-0031301,Jeremy,Hill,FLEX,300271201459122176,1
+2016,15,Lukas,Vienna Peerfects,Kirk Cousins,QB,WAS,8.85,Flo,Allahu Akbar Bombers,1166,00-0029604,Kirk,Cousins,QB,300271201459122176,1
+2016,15,Lukas,Vienna Peerfects,MIN,DEF,MIN,-1,Flo,Allahu Akbar Bombers,MIN,,Dave,Caldwell,DEF,300271201459122176,1
+2016,15,Lukas,Vienna Peerfects,Mike Evans,WR,TB,5.9,Flo,Allahu Akbar Bombers,2216,00-0031408,Mike,Evans,WR2,300271201459122176,1
+2016,15,Lukas,Vienna Peerfects,Travis Kelce,TE,KC,4.1,Flo,Allahu Akbar Bombers,1466,00-0030506,Travis,Kelce,TE,300271201459122176,1
+2016,15,Sipper,Gotham Knights,BUF,DEF,BUF,14,Kracher,Vienna Porn Legends,BUF,,Dave,Caldwell,DEF,867385478100488192,8
+2016,15,Sipper,Gotham Knights,Brandon McManus,K,DEN,3,Kracher,Vienna Porn Legends,1433,00-0029822,Brandon,McManus,K,867385478100488192,8
+2016,15,Sipper,Gotham Knights,DeSean Jackson,WR,WAS,11.1,Kracher,Vienna Porn Legends,147,00-0026189,DeSean,Jackson,WR1,867385478100488192,8
+2016,15,Sipper,Gotham Knights,Dez Bryant,WR,DAL,8.2,Kracher,Vienna Porn Legends,574,00-0027902,Dez,Bryant,WR2,867385478100488192,8
+2016,15,Sipper,Gotham Knights,Le'Veon Bell,FLEX,PIT,13.1,Kracher,Vienna Porn Legends,1408,00-0030496,Le'Veon,Bell,FLEX,867385478100488192,8
+2016,15,Sipper,Gotham Knights,Matt Ryan,QB,ATL,23.2,Kracher,Vienna Porn Legends,24,00-0026143,Matt,Ryan,QB,867385478100488192,8
+2016,15,Sipper,Gotham Knights,Tevin Coleman,RB,ATL,5.6,Kracher,Vienna Porn Legends,2378,00-0032058,Tevin,Coleman,RB,867385478100488192,8
+2016,15,Sipper,Gotham Knights,Tyler Eifert,TE,CIN,0.9,Kracher,Vienna Porn Legends,1388,00-0030549,Tyler,Eifert,TE,867385478100488192,8
+2016,16,Flo,Allahu Akbar Bombers,Aaron Rodgers,QB,GB,39.65,Kracher,Vienna Porn Legends,96,00-0023459,Aaron,Rodgers,QB,618949694634192896,4
+2016,16,Flo,Allahu Akbar Bombers,David Johnson,RB,ARI,24.6,Kracher,Vienna Porn Legends,2391,00-0032187,David,Johnson,RB,618949694634192896,4
+2016,16,Flo,Allahu Akbar Bombers,GB,DEF,GB,11,Kracher,Vienna Porn Legends,GB,,Dave,Caldwell,DEF,618949694634192896,4
+2016,16,Flo,Allahu Akbar Bombers,LeSean McCoy,FLEX,BUF,19.5,Kracher,Vienna Porn Legends,676,00-0027029,LeSean,McCoy,FLEX,618949694634192896,4
+2016,16,Flo,Allahu Akbar Bombers,Matt Bryant,K,ATL,19,Kracher,Vienna Porn Legends,127,00-0020578,Matt,Bryant,K,618949694634192896,4
+2016,16,Flo,Allahu Akbar Bombers,Michael Crabtree,WR,LV,8,Kracher,Vienna Porn Legends,455,00-0026986,Michael,Crabtree,WR2,618949694634192896,4
+2016,16,Flo,Allahu Akbar Bombers,T.Y. Hilton,WR,IND,11.5,Kracher,Vienna Porn Legends,1110,00-0029608,T.Y.,Hilton,WR1,618949694634192896,4
+2016,16,Flo,Allahu Akbar Bombers,Zach Ertz,TE,PHI,3.3,Kracher,Vienna Porn Legends,1339,00-0030061,Zach,Ertz,TE,618949694634192896,4
+2016,16,Kracher,Vienna Porn Legends,Dak Prescott,QB,DAL,28.1,Flo,Allahu Akbar Bombers,3294,00-0033077,Dak,Prescott,QB,499669068995883008,2
+2016,16,Kracher,Vienna Porn Legends,Demaryius Thomas,WR,DEN,2,Flo,Allahu Akbar Bombers,560,00-0027874,Demaryius,Thomas,WR2,499669068995883008,2
+2016,16,Kracher,Vienna Porn Legends,Ezekiel Elliott,RB,DAL,19.2,Flo,Allahu Akbar Bombers,3164,00-0033045,Ezekiel,Elliott,RB,499669068995883008,2
+2016,16,Kracher,Vienna Porn Legends,Justin Tucker,K,BAL,14,Flo,Allahu Akbar Bombers,1264,00-0029597,Justin,Tucker,K,499669068995883008,2
+2016,16,Kracher,Vienna Porn Legends,Kyle Rudolph,TE,MIN,5.3,Flo,Allahu Akbar Bombers,943,00-0027981,Kyle,Rudolph,TE,499669068995883008,2
+2016,16,Kracher,Vienna Porn Legends,LAC,DEF,LAC,14,Flo,Allahu Akbar Bombers,LAC,,Dave,Caldwell,DEF,499669068995883008,2
+2016,16,Kracher,Vienna Porn Legends,Latavius Murray,FLEX,LV,5.1,Flo,Allahu Akbar Bombers,1476,00-0030513,Latavius,Murray,FLEX,499669068995883008,2
+2016,16,Kracher,Vienna Porn Legends,Odell Beckham,WR,NYG,15,Flo,Allahu Akbar Bombers,2078,00-0031235,Odell,Beckham,WR1,499669068995883008,2
+2017,15,Jan,Ottakring Chababos,Chris Boswell,K,,7,Matthias,Doeblinger Ghettoboys,1945,00-0031136,Chris,Boswell,K,851836703332212736,7
+2017,15,Jan,Ottakring Chababos,Dak Prescott,QB,,10.8,Matthias,Doeblinger Ghettoboys,3294,00-0033077,Dak,Prescott,QB,851836703332212736,7
+2017,15,Jan,Ottakring Chababos,Devonta Freeman,RB,,22.4,Matthias,Doeblinger Ghettoboys,2168,00-0031285,Devonta,Freeman,RB,851836703332212736,7
+2017,15,Jan,Ottakring Chababos,Evan Engram,TE,,10.1,Matthias,Doeblinger Ghettoboys,4066,00-0033881,Evan,Engram,TE,851836703332212736,7
+2017,15,Jan,Ottakring Chababos,Jarvis Landry,WR,,9.9,Matthias,Doeblinger Ghettoboys,1825,00-0031382,Jarvis,Landry,WR1,851836703332212736,7
+2017,15,Jan,Ottakring Chababos,Marvin Jones,WR,,8.5,Matthias,Doeblinger Ghettoboys,1067,00-0029293,Marvin,Jones,WR2,851836703332212736,7
+2017,15,Jan,Ottakring Chababos,PHI,DEF,PHI,6,Matthias,Doeblinger Ghettoboys,PHI,,Dave,Caldwell,DEF,851836703332212736,7
+2017,15,Jan,Ottakring Chababos,Todd Gurley,FLEX,,38,Matthias,Doeblinger Ghettoboys,2315,00-0032241,Todd,Gurley,FLEX,851836703332212736,7
+2017,15,Lukas,Vienna Peerfects,Alvin Kamara,FLEX,,13.9,Sipper,Gotham Knights,4035,00-0033906,Alvin,Kamara,FLEX,300271201459122176,1
+2017,15,Lukas,Vienna Peerfects,Brandin Cooks,WR,,11,Sipper,Gotham Knights,2197,00-0031236,Brandin,Cooks,WR1,300271201459122176,1
+2017,15,Lukas,Vienna Peerfects,DEN,DEF,DEN,6,Sipper,Gotham Knights,DEN,,Dave,Caldwell,DEF,300271201459122176,1
+2017,15,Lukas,Vienna Peerfects,Drew Brees,QB,,20.95,Sipper,Gotham Knights,289,00-0020531,Drew,Brees,QB,300271201459122176,1
+2017,15,Lukas,Vienna Peerfects,Harrison Butker,K,,10,Sipper,Gotham Knights,4227,00-0033303,Harrison,Butker,K,300271201459122176,1
+2017,15,Lukas,Vienna Peerfects,Jamaal Williams,RB,,3,Sipper,Gotham Knights,4149,00-0033948,Jamaal,Williams,RB,300271201459122176,1
+2017,15,Lukas,Vienna Peerfects,Jimmy Graham,TE,,-0.1,Sipper,Gotham Knights,616,00-0027696,Jimmy,Graham,TE,300271201459122176,1
+2017,15,Lukas,Vienna Peerfects,Josh Gordon,WR,,4.7,Sipper,Gotham Knights,1244,00-0029664,Josh,Gordon,WR2,300271201459122176,1
+2017,15,Matthias,Doeblinger Ghettoboys,A.J. Green,WR,,3,Jan,Ottakring Chababos,830,00-0027942,A.J.,Green,WR2,788517875064360960,3
+2017,15,Matthias,Doeblinger Ghettoboys,Davante Adams,WR,,10.7,Jan,Ottakring Chababos,2133,00-0031381,Davante,Adams,WR1,788517875064360960,3
+2017,15,Matthias,Doeblinger Ghettoboys,Kerwynn Williams,RB,,6.1,Jan,Ottakring Chababos,1441,00-0030117,Kerwynn,Williams,RB,788517875064360960,3
+2017,15,Matthias,Doeblinger Ghettoboys,Marshawn Lynch,FLEX,,9.2,Jan,Ottakring Chababos,745,00-0025399,Marshawn,Lynch,FLEX,788517875064360960,3
+2017,15,Matthias,Doeblinger Ghettoboys,NO,DEF,NO,8,Jan,Ottakring Chababos,NO,,Dave,Caldwell,DEF,788517875064360960,3
+2017,15,Matthias,Doeblinger Ghettoboys,Russell Wilson,QB,,5,Jan,Ottakring Chababos,1234,00-0029263,Russell,Wilson,QB,788517875064360960,3
+2017,15,Matthias,Doeblinger Ghettoboys,Wil Lutz,K,,5,Jan,Ottakring Chababos,3678,00-0032569,Wil,Lutz,K,788517875064360960,3
+2017,15,Matthias,Doeblinger Ghettoboys,Zach Ertz,TE,,10.6,Jan,Ottakring Chababos,1339,00-0030061,Zach,Ertz,TE,788517875064360960,3
+2017,15,Sipper,Gotham Knights,Blake Bortles,QB,,30.3,Lukas,Vienna Peerfects,1979,00-0031407,Blake,Bortles,QB,867385478100488192,8
+2017,15,Sipper,Gotham Knights,Kareem Hunt,RB,,30.6,Lukas,Vienna Peerfects,4098,00-0033923,Kareem,Hunt,RB,867385478100488192,8
+2017,15,Sipper,Gotham Knights,Keenan Allen,WR,,5.4,Lukas,Vienna Peerfects,1479,00-0030279,Keenan,Allen,WR2,867385478100488192,8
+2017,15,Sipper,Gotham Knights,LeSean McCoy,FLEX,,19.6,Lukas,Vienna Peerfects,676,00-0027029,LeSean,McCoy,FLEX,867385478100488192,8
+2017,15,Sipper,Gotham Knights,Michael Thomas,WR,,14.3,Lukas,Vienna Peerfects,3199,00-0032765,Michael,Thomas,WR1,867385478100488192,8
+2017,15,Sipper,Gotham Knights,Stephen Gostkowski,K,,5,Lukas,Vienna Peerfects,110,00-0024333,Stephen,Gostkowski,K,867385478100488192,8
+2017,15,Sipper,Gotham Knights,Travis Kelce,TE,,4.6,Lukas,Vienna Peerfects,1466,00-0030506,Travis,Kelce,TE,867385478100488192,8
+2017,15,Sipper,Gotham Knights,WAS,DEF,WAS,12,Lukas,Vienna Peerfects,WAS,,Dave,Caldwell,DEF,867385478100488192,8
+2017,16,Jan,Ottakring Chababos,Chris Boswell,K,,8,Sipper,Gotham Knights,1945,00-0031136,Chris,Boswell,K,851836703332212736,7
+2017,16,Jan,Ottakring Chababos,Dak Prescott,QB,,1.15,Sipper,Gotham Knights,3294,00-0033077,Dak,Prescott,QB,851836703332212736,7
+2017,16,Jan,Ottakring Chababos,Devonta Freeman,RB,,2.6,Sipper,Gotham Knights,2168,00-0031285,Devonta,Freeman,RB,851836703332212736,7
+2017,16,Jan,Ottakring Chababos,Evan Engram,TE,,1.2,Sipper,Gotham Knights,4066,00-0033881,Evan,Engram,TE,851836703332212736,7
+2017,16,Jan,Ottakring Chababos,Jarvis Landry,WR,,2.1,Sipper,Gotham Knights,1825,00-0031382,Jarvis,Landry,WR2,851836703332212736,7
+2017,16,Jan,Ottakring Chababos,MIN,DEF,MIN,17,Sipper,Gotham Knights,MIN,,Dave,Caldwell,DEF,851836703332212736,7
+2017,16,Jan,Ottakring Chababos,Marvin Jones,WR,,5,Sipper,Gotham Knights,1067,00-0029293,Marvin,Jones,WR1,851836703332212736,7
+2017,16,Jan,Ottakring Chababos,Todd Gurley,FLEX,,37.6,Sipper,Gotham Knights,2315,00-0032241,Todd,Gurley,FLEX,851836703332212736,7
+2017,16,Sipper,Gotham Knights,Blake Bortles,QB,,23.2,Jan,Ottakring Chababos,1979,00-0031407,Blake,Bortles,QB,867385478100488192,8
+2017,16,Sipper,Gotham Knights,Kareem Hunt,RB,,15.6,Jan,Ottakring Chababos,4098,00-0033923,Kareem,Hunt,RB,867385478100488192,8
+2017,16,Sipper,Gotham Knights,Keenan Allen,WR,,6.3,Jan,Ottakring Chababos,1479,00-0030279,Keenan,Allen,WR2,867385478100488192,8
+2017,16,Sipper,Gotham Knights,LAC,DEF,LAC,16,Jan,Ottakring Chababos,LAC,,Dave,Caldwell,DEF,867385478100488192,8
+2017,16,Sipper,Gotham Knights,LeSean McCoy,FLEX,,14.7,Jan,Ottakring Chababos,676,00-0027029,LeSean,McCoy,FLEX,867385478100488192,8
+2017,16,Sipper,Gotham Knights,Michael Thomas,WR,,6.6,Jan,Ottakring Chababos,3199,00-0032765,Michael,Thomas,WR1,867385478100488192,8
+2017,16,Sipper,Gotham Knights,Stephen Gostkowski,K,,10,Jan,Ottakring Chababos,110,00-0024333,Stephen,Gostkowski,K,867385478100488192,8
+2017,16,Sipper,Gotham Knights,Travis Kelce,TE,,9.7,Jan,Ottakring Chababos,1466,00-0030506,Travis,Kelce,TE,867385478100488192,8
+2018,15,Edin,Ottakringer Radler,ATL,DEF,ATL,22,Flo,Swiss Bombers,ATL,,Dave,Caldwell,DEF,788788865686233088,5
+2018,15,Edin,Ottakringer Radler,Adam Humphries,WR,,2.3,Flo,Swiss Bombers,2822,00-0032009,Adam,Humphries,WR2,788788865686233088,5
+2018,15,Edin,Ottakringer Radler,Ben Roethlisberger,QB,,13.45,Flo,Swiss Bombers,138,00-0022924,Ben,Roethlisberger,QB,788788865686233088,5
+2018,15,Edin,Ottakringer Radler,Doug Martin,FLEX,,3.9,Flo,Swiss Bombers,1195,00-0029613,Doug,Martin,FLEX,788788865686233088,5
+2018,15,Edin,Ottakringer Radler,Jarvis Landry,WR,,3.7,Flo,Swiss Bombers,1825,00-0031382,Jarvis,Landry,WR1,788788865686233088,5
+2018,15,Edin,Ottakringer Radler,Ka'imi Fairbairn,K,,17,Flo,Swiss Bombers,3451,00-0032726,Ka'imi,Fairbairn,K,788788865686233088,5
+2018,15,Edin,Ottakringer Radler,Lamar Miller,RB,,0.8,Flo,Swiss Bombers,1048,00-0029615,Lamar,Miller,RB,788788865686233088,5
+2018,15,Edin,Ottakringer Radler,Travis Kelce,TE,,6.1,Flo,Swiss Bombers,1466,00-0030506,Travis,Kelce,TE,788788865686233088,5
+2018,15,Flo,Swiss Bombers,Brandin Cooks,WR,,5.9,Edin,Ottakringer Radler,2197,00-0031236,Brandin,Cooks,WR2,618949694634192896,4
+2018,15,Flo,Swiss Bombers,DEN,DEF,DEN,9,Edin,Ottakringer Radler,DEN,,Dave,Caldwell,DEF,618949694634192896,4
+2018,15,Flo,Swiss Bombers,Dalvin Cook,FLEX,,26.3,Edin,Ottakringer Radler,4029,00-0033893,Dalvin,Cook,FLEX,618949694634192896,4
+2018,15,Flo,Swiss Bombers,Eric Ebron,TE,,0.8,Edin,Ottakringer Radler,2118,00-0031387,Eric,Ebron,TE,618949694634192896,4
+2018,15,Flo,Swiss Bombers,Lamar Jackson,QB,,16.05,Edin,Ottakringer Radler,4881,00-0034796,Lamar,Jackson,QB,618949694634192896,4
+2018,15,Flo,Swiss Bombers,T.Y. Hilton,WR,,8.5,Edin,Ottakringer Radler,1110,00-0029608,T.Y.,Hilton,WR1,618949694634192896,4
+2018,15,Flo,Swiss Bombers,Todd Gurley,RB,,22.4,Edin,Ottakringer Radler,2315,00-0032241,Todd,Gurley,RB,618949694634192896,4
+2018,15,Flo,Swiss Bombers,Wil Lutz,K,,4,Edin,Ottakringer Radler,3678,00-0032569,Wil,Lutz,K,618949694634192896,4
+2018,15,Lukas,Vienna Peerfects,Alvin Kamara,FLEX,,15.3,Matthias,Stadlauer Ghettoboys,4035,00-0033906,Alvin,Kamara,FLEX,300271201459122176,1
+2018,15,Lukas,Vienna Peerfects,Brett Maher,K,,0,Matthias,Stadlauer Ghettoboys,4958,00-0030332,Brett,Maher,K,300271201459122176,1
+2018,15,Lukas,Vienna Peerfects,Chris Carson,RB,,19.8,Matthias,Stadlauer Ghettoboys,4273,00-0033594,Chris,Carson,RB,300271201459122176,1
+2018,15,Lukas,Vienna Peerfects,David Njoku,TE,,3,Matthias,Stadlauer Ghettoboys,4033,00-0033885,David,Njoku,TE,300271201459122176,1
+2018,15,Lukas,Vienna Peerfects,JAX,DEF,JAX,10,Matthias,Stadlauer Ghettoboys,JAX,,Dave,Caldwell,DEF,300271201459122176,1
+2018,15,Lukas,Vienna Peerfects,Michael Thomas,WR,,4.9,Matthias,Stadlauer Ghettoboys,3199,00-0032765,Michael,Thomas,WR1,300271201459122176,1
+2018,15,Lukas,Vienna Peerfects,Russell Wilson,QB,,19.35,Matthias,Stadlauer Ghettoboys,1234,00-0029263,Russell,Wilson,QB,300271201459122176,1
+2018,15,Lukas,Vienna Peerfects,Tyreek Hill,WR,,4.1,Matthias,Stadlauer Ghettoboys,3321,00-0033040,Tyreek,Hill,WR2,300271201459122176,1
+2018,15,Matthias,Stadlauer Ghettoboys,Andrew Luck,QB,,10.6,Lukas,Vienna Peerfects,1111,00-0029668,Andrew,Luck,QB,788517875064360960,3
+2018,15,Matthias,Stadlauer Ghettoboys,Greg Zuerlein,K,,9,Lukas,Vienna Peerfects,1266,00-0029621,Greg,Zuerlein,K,788517875064360960,3
+2018,15,Matthias,Stadlauer Ghettoboys,James White,FLEX,,3.7,Lukas,Vienna Peerfects,1848,00-0031062,James,White,FLEX,788517875064360960,3
+2018,15,Matthias,Stadlauer Ghettoboys,Jared Cook,TE,,2.3,Lukas,Vienna Peerfects,367,00-0027061,Jared,Cook,TE,788517875064360960,3
+2018,15,Matthias,Stadlauer Ghettoboys,Jordan Howard,RB,,11.5,Lukas,Vienna Peerfects,3306,00-0032780,Jordan,Howard,RB,788517875064360960,3
+2018,15,Matthias,Stadlauer Ghettoboys,Julio Jones,WR,,13.2,Lukas,Vienna Peerfects,947,00-0027944,Julio,Jones,WR1,788517875064360960,3
+2018,15,Matthias,Stadlauer Ghettoboys,NO,DEF,NO,14,Lukas,Vienna Peerfects,NO,,Dave,Caldwell,DEF,788517875064360960,3
+2018,15,Matthias,Stadlauer Ghettoboys,Robert Woods,WR,,9.3,Lukas,Vienna Peerfects,1352,00-0030431,Robert,Woods,WR2,788517875064360960,3
+2018,16,Flo,Swiss Bombers,Brandin Cooks,WR,,6.2,Lukas,Vienna Peerfects,2197,00-0031236,Brandin,Cooks,WR2,618949694634192896,4
+2018,16,Flo,Swiss Bombers,Dalvin Cook,RB,,10.8,Lukas,Vienna Peerfects,4029,00-0033893,Dalvin,Cook,RB,618949694634192896,4
+2018,16,Flo,Swiss Bombers,Deshaun Watson,QB,,34.85,Lukas,Vienna Peerfects,4017,00-0033537,Deshaun,Watson,QB,618949694634192896,4
+2018,16,Flo,Swiss Bombers,Eric Ebron,TE,,2.8,Lukas,Vienna Peerfects,2118,00-0031387,Eric,Ebron,TE,618949694634192896,4
+2018,16,Flo,Swiss Bombers,Josh Reynolds,FLEX,,4.4,Lukas,Vienna Peerfects,4171,00-0033943,Josh,Reynolds,FLEX,618949694634192896,4
+2018,16,Flo,Swiss Bombers,T.Y. Hilton,WR,,13.8,Lukas,Vienna Peerfects,1110,00-0029608,T.Y.,Hilton,WR1,618949694634192896,4
+2018,16,Flo,Swiss Bombers,TEN,DEF,TEN,14,Lukas,Vienna Peerfects,TEN,,Dave,Caldwell,DEF,618949694634192896,4
+2018,16,Flo,Swiss Bombers,Wil Lutz,K,,7,Lukas,Vienna Peerfects,3678,00-0032569,Wil,Lutz,K,618949694634192896,4
+2018,16,Lukas,Vienna Peerfects,Alvin Kamara,FLEX,,20.5,Flo,Swiss Bombers,4035,00-0033906,Alvin,Kamara,FLEX,300271201459122176,1
+2018,16,Lukas,Vienna Peerfects,Brett Maher,K,,8,Flo,Swiss Bombers,4958,00-0030332,Brett,Maher,K,300271201459122176,1
+2018,16,Lukas,Vienna Peerfects,CHI,DEF,CHI,9,Flo,Swiss Bombers,CHI,,Dave,Caldwell,DEF,300271201459122176,1
+2018,16,Lukas,Vienna Peerfects,Chris Carson,RB,,21.6,Flo,Swiss Bombers,4273,00-0033594,Chris,Carson,RB,300271201459122176,1
+2018,16,Lukas,Vienna Peerfects,David Njoku,TE,,12.3,Flo,Swiss Bombers,4033,00-0033885,David,Njoku,TE,300271201459122176,1
+2018,16,Lukas,Vienna Peerfects,Michael Thomas,WR,,15.9,Flo,Swiss Bombers,3199,00-0032765,Michael,Thomas,WR1,300271201459122176,1
+2018,16,Lukas,Vienna Peerfects,Russell Wilson,QB,,31.25,Flo,Swiss Bombers,1234,00-0029263,Russell,Wilson,QB,300271201459122176,1
+2018,16,Lukas,Vienna Peerfects,Tyreek Hill,WR,,9.1,Flo,Swiss Bombers,3321,00-0033040,Tyreek,Hill,WR2,300271201459122176,1
+2019,15,Flo,Swiss Bombers,Aaron Jones,RB,,15.1,Kracher,Penzinger Pornstars,4199,00-0033293,Aaron,Jones,RB,618949694634192896,4
+2019,15,Flo,Swiss Bombers,Chris Godwin,WR,,12.1,Kracher,Penzinger Pornstars,4037,00-0033921,Chris,Godwin,WR1,618949694634192896,4
+2019,15,Flo,Swiss Bombers,DeAndre Hopkins,WR,,11.9,Kracher,Penzinger Pornstars,1426,00-0030564,DeAndre,Hopkins,WR2,618949694634192896,4
+2019,15,Flo,Swiss Bombers,George Kittle,TE,,12.4,Kracher,Penzinger Pornstars,4217,00-0033288,George,Kittle,TE,618949694634192896,4
+2019,15,Flo,Swiss Bombers,Jason Myers,K,,4,Kracher,Penzinger Pornstars,2747,00-0031492,Jason,Myers,K,618949694634192896,4
+2019,15,Flo,Swiss Bombers,Lamar Jackson,QB,,42.2,Kracher,Penzinger Pornstars,4881,00-0034796,Lamar,Jackson,QB,618949694634192896,4
+2019,15,Flo,Swiss Bombers,Phillip Lindsay,FLEX,,3.2,Kracher,Penzinger Pornstars,5170,00-0034109,Phillip,Lindsay,FLEX,618949694634192896,4
+2019,15,Flo,Swiss Bombers,SEA,DEF,SEA,11,Kracher,Penzinger Pornstars,SEA,,Dave,Caldwell,DEF,618949694634192896,4
+2019,15,Jan,Ottakring Chababos,Austin Hooper,TE,,2,Sipper,Gotham Knights,3202,00-0032392,Austin,Hooper,TE,851836703332212736,7
+2019,15,Jan,Ottakring Chababos,Chris Carson,RB,,23.7,Sipper,Gotham Knights,4273,00-0033594,Chris,Carson,RB,851836703332212736,7
+2019,15,Jan,Ottakring Chababos,Cooper Kupp,WR,,9.1,Sipper,Gotham Knights,4039,00-0033908,Cooper,Kupp,WR2,851836703332212736,7
+2019,15,Jan,Ottakring Chababos,Davante Adams,WR,,15.3,Sipper,Gotham Knights,2133,00-0031381,Davante,Adams,WR1,851836703332212736,7
+2019,15,Jan,Ottakring Chababos,Deshaun Watson,QB,,17.35,Sipper,Gotham Knights,4017,00-0033537,Deshaun,Watson,QB,851836703332212736,7
+2019,15,Jan,Ottakring Chababos,Greg Zuerlein,K,,1,Sipper,Gotham Knights,1266,00-0029621,Greg,Zuerlein,K,851836703332212736,7
+2019,15,Jan,Ottakring Chababos,PIT,DEF,PIT,9,Sipper,Gotham Knights,PIT,,Dave,Caldwell,DEF,851836703332212736,7
+2019,15,Jan,Ottakring Chababos,Todd Gurley,FLEX,,15.8,Sipper,Gotham Knights,2315,00-0032241,Todd,Gurley,FLEX,851836703332212736,7
+2019,15,Kracher,Penzinger Pornstars,BAL,DEF,BAL,8,Flo,Swiss Bombers,BAL,,Dave,Caldwell,DEF,499669068995883008,2
+2019,15,Kracher,Penzinger Pornstars,Ezekiel Elliott,RB,,26,Flo,Swiss Bombers,3164,00-0033045,Ezekiel,Elliott,RB,499669068995883008,2
+2019,15,Kracher,Penzinger Pornstars,Josh Jacobs,FLEX,,10.9,Flo,Swiss Bombers,5850,00-0035700,Josh,Jacobs,FLEX,499669068995883008,2
+2019,15,Kracher,Penzinger Pornstars,Julio Jones,WR,,23.4,Flo,Swiss Bombers,947,00-0027944,Julio,Jones,WR1,499669068995883008,2
+2019,15,Kracher,Penzinger Pornstars,Justin Tucker,K,,3,Flo,Swiss Bombers,1264,00-0029597,Justin,Tucker,K,499669068995883008,2
+2019,15,Kracher,Penzinger Pornstars,Kenny Golladay,WR,,4.4,Flo,Swiss Bombers,4131,00-0033932,Kenny,Golladay,WR2,499669068995883008,2
+2019,15,Kracher,Penzinger Pornstars,Patrick Mahomes,QB,,24.1,Flo,Swiss Bombers,4046,00-0033873,Patrick,Mahomes,QB,499669068995883008,2
+2019,15,Kracher,Penzinger Pornstars,Tyler Higbee,TE,,11.1,Flo,Swiss Bombers,3271,00-0033110,Tyler,Higbee,TE,499669068995883008,2
+2019,15,Sipper,Gotham Knights,Amari Cooper,WR,,1.9,Jan,Ottakring Chababos,2309,00-0031544,Amari,Cooper,WR2,867385478100488192,8
+2019,15,Sipper,Gotham Knights,Austin Seibert,K,,6,Jan,Ottakring Chababos,6219,00-0035145,Austin,Seibert,K,867385478100488192,8
+2019,15,Sipper,Gotham Knights,Derrick Henry,RB,,8.6,Jan,Ottakring Chababos,3198,00-0032764,Derrick,Henry,RB,867385478100488192,8
+2019,15,Sipper,Gotham Knights,Jameis Winston,QB,,38.3,Jan,Ottakring Chababos,2306,00-0031503,Jameis,Winston,QB,867385478100488192,8
+2019,15,Sipper,Gotham Knights,Keenan Allen,WR,,9.9,Jan,Ottakring Chababos,1479,00-0030279,Keenan,Allen,WR1,867385478100488192,8
+2019,15,Sipper,Gotham Knights,NE,DEF,NE,23,Jan,Ottakring Chababos,NE,,Dave,Caldwell,DEF,867385478100488192,8
+2019,15,Sipper,Gotham Knights,Nick Chubb,FLEX,,19.8,Jan,Ottakring Chababos,4988,00-0034791,Nick,Chubb,FLEX,867385478100488192,8
+2019,15,Sipper,Gotham Knights,Travis Kelce,TE,,14.2,Jan,Ottakring Chababos,1466,00-0030506,Travis,Kelce,TE,867385478100488192,8
+2019,16,Flo,Swiss Bombers,Aaron Jones,RB,,23,Sipper,Gotham Knights,4199,00-0033293,Aaron,Jones,RB,618949694634192896,4
+2019,16,Flo,Swiss Bombers,DEN,DEF,DEN,5,Sipper,Gotham Knights,DEN,,Dave,Caldwell,DEF,618949694634192896,4
+2019,16,Flo,Swiss Bombers,DeAndre Hopkins,WR,,2.3,Sipper,Gotham Knights,1426,00-0030564,DeAndre,Hopkins,WR2,618949694634192896,4
+2019,16,Flo,Swiss Bombers,George Kittle,TE,,12.9,Sipper,Gotham Knights,4217,00-0033288,George,Kittle,TE,618949694634192896,4
+2019,16,Flo,Swiss Bombers,Jason Myers,K,,7,Sipper,Gotham Knights,2747,00-0031492,Jason,Myers,K,618949694634192896,4
+2019,16,Flo,Swiss Bombers,Joe Mixon,FLEX,,7.3,Sipper,Gotham Knights,4018,00-0033897,Joe,Mixon,FLEX,618949694634192896,4
+2019,16,Flo,Swiss Bombers,Lamar Jackson,QB,,33.2,Sipper,Gotham Knights,4881,00-0034796,Lamar,Jackson,QB,618949694634192896,4
+2019,16,Flo,Swiss Bombers,Terry McLaurin,WR,,8.6,Sipper,Gotham Knights,5927,00-0035659,Terry,McLaurin,WR1,618949694634192896,4
+2019,16,Sipper,Gotham Knights,Adrian Peterson,RB,,10.5,Flo,Swiss Bombers,184,00-0025394,Adrian,Peterson,RB,867385478100488192,8
+2019,16,Sipper,Gotham Knights,Amari Cooper,WR,,2.4,Flo,Swiss Bombers,2309,00-0031544,Amari,Cooper,WR2,867385478100488192,8
+2019,16,Sipper,Gotham Knights,Jameis Winston,QB,,8.35,Flo,Swiss Bombers,2306,00-0031503,Jameis,Winston,QB,867385478100488192,8
+2019,16,Sipper,Gotham Knights,Keenan Allen,WR,,6.6,Flo,Swiss Bombers,1479,00-0030279,Keenan,Allen,WR1,867385478100488192,8
+2019,16,Sipper,Gotham Knights,Matt Gay,K,,9,Flo,Swiss Bombers,6083,00-0035269,Matt,Gay,K,867385478100488192,8
+2019,16,Sipper,Gotham Knights,NE,DEF,NE,5,Flo,Swiss Bombers,NE,,Dave,Caldwell,DEF,867385478100488192,8
+2019,16,Sipper,Gotham Knights,Nick Chubb,FLEX,,4.5,Flo,Swiss Bombers,4988,00-0034791,Nick,Chubb,FLEX,867385478100488192,8
+2019,16,Sipper,Gotham Knights,Travis Kelce,TE,,12.4,Flo,Swiss Bombers,1466,00-0030506,Travis,Kelce,TE,867385478100488192,8
+2020,15,Flo,Swiss Bombers,Adam Thielen,WR,,6.1,Sipper,Gotham Knights,1689,00-0030035,Adam,Thielen,WR2,618949694634192896,4
+2020,15,Flo,Swiss Bombers,Allen Robinson,WR,,8.3,Sipper,Gotham Knights,1992,00-0031428,Allen,Robinson,WR1,618949694634192896,4
+2020,15,Flo,Swiss Bombers,Alvin Kamara,RB,,14.4,Sipper,Gotham Knights,4035,00-0033906,Alvin,Kamara,RB,618949694634192896,4
+2020,15,Flo,Swiss Bombers,CLE,DEF,CLE,9,Sipper,Gotham Knights,CLE,,Dave,Caldwell,DEF,618949694634192896,4
+2020,15,Flo,Swiss Bombers,Kenyan Drake,FLEX,,4,Sipper,Gotham Knights,3242,00-0033118,Kenyan,Drake,FLEX,618949694634192896,4
+2020,15,Flo,Swiss Bombers,Lamar Jackson,QB,,29.65,Sipper,Gotham Knights,4881,00-0034796,Lamar,Jackson,QB,618949694634192896,4
+2020,15,Flo,Swiss Bombers,Rodrigo Blankenship,K,,9,Sipper,Gotham Knights,7062,00-0035849,Rodrigo,Blankenship,K,618949694634192896,4
+2020,15,Flo,Swiss Bombers,Travis Kelce,TE,,13.8,Sipper,Gotham Knights,1466,00-0030506,Travis,Kelce,TE,618949694634192896,4
+2020,15,Lukas,Peerli Bears,A.J. Brown,WR,,9.4,Matthias,Stadlauer Ghettoboys,5859,00-0035676,A.J.,Brown,WR2,300271201459122176,1
+2020,15,Lukas,Peerli Bears,Aaron Rodgers,QB,,14.75,Matthias,Stadlauer Ghettoboys,96,00-0023459,Aaron,Rodgers,QB,300271201459122176,1
+2020,15,Lukas,Peerli Bears,Austin Ekeler,FLEX,,7.9,Matthias,Stadlauer Ghettoboys,4663,00-0033699,Austin,Ekeler,FLEX,300271201459122176,1
+2020,15,Lukas,Peerli Bears,Calvin Ridley,WR,,21.3,Matthias,Stadlauer Ghettoboys,4981,00-0034837,Calvin,Ridley,WR1,300271201459122176,1
+2020,15,Lukas,Peerli Bears,Darren Waller,TE,,20,Matthias,Stadlauer Ghettoboys,2505,00-0031610,Darren,Waller,TE,300271201459122176,1
+2020,15,Lukas,Peerli Bears,Jonathan Taylor,RB,,14.5,Matthias,Stadlauer Ghettoboys,6813,00-0036223,Jonathan,Taylor,RB,300271201459122176,1
+2020,15,Lukas,Peerli Bears,LAR,DEF,LAR,3,Matthias,Stadlauer Ghettoboys,LAR,,Dave,Caldwell,DEF,300271201459122176,1
+2020,15,Lukas,Peerli Bears,Matt Gay,K,,8,Matthias,Stadlauer Ghettoboys,6083,00-0035269,Matt,Gay,K,300271201459122176,1
+2020,15,Matthias,Stadlauer Ghettoboys,BAL,DEF,BAL,11,Lukas,Peerli Bears,BAL,,Dave,Caldwell,DEF,788517875064360960,3
+2020,15,Matthias,Stadlauer Ghettoboys,Brandon Aiyuk,WR,,12.3,Lukas,Peerli Bears,6803,00-0036261,Brandon,Aiyuk,WR1,788517875064360960,3
+2020,15,Matthias,Stadlauer Ghettoboys,Cam Akers,RB,,6.2,Lukas,Peerli Bears,6938,00-0036414,Cam,Akers,RB,788517875064360960,3
+2020,15,Matthias,Stadlauer Ghettoboys,D'Andre Swift,FLEX,,15.2,Lukas,Peerli Bears,6790,00-0036275,D'Andre,Swift,FLEX,788517875064360960,3
+2020,15,Matthias,Stadlauer Ghettoboys,Davante Adams,WR,,4.2,Lukas,Peerli Bears,2133,00-0031381,Davante,Adams,WR2,788517875064360960,3
+2020,15,Matthias,Stadlauer Ghettoboys,Eric Ebron,TE,,0,Lukas,Peerli Bears,2118,00-0031387,Eric,Ebron,TE,788517875064360960,3
+2020,15,Matthias,Stadlauer Ghettoboys,Jason Sanders,K,,2,Lukas,Peerli Bears,5119,00-0034794,Jason,Sanders,K,788517875064360960,3
+2020,15,Matthias,Stadlauer Ghettoboys,Josh Allen,QB,,39.25,Lukas,Peerli Bears,4984,00-0034857,Josh,Allen,QB,788517875064360960,3
+2020,15,Sipper,Gotham Knights,Dalvin Cook,RB,,20.9,Flo,Swiss Bombers,4029,00-0033893,Dalvin,Cook,RB,867385478100488192,8
+2020,15,Sipper,Gotham Knights,Harrison Butker,K,,4,Flo,Swiss Bombers,4227,00-0033303,Harrison,Butker,K,867385478100488192,8
+2020,15,Sipper,Gotham Knights,Hunter Henry,TE,,11.5,Flo,Swiss Bombers,3214,00-0033090,Hunter,Henry,TE,867385478100488192,8
+2020,15,Sipper,Gotham Knights,Jared Goff,QB,,15.35,Flo,Swiss Bombers,3163,00-0033106,Jared,Goff,QB,867385478100488192,8
+2020,15,Sipper,Gotham Knights,Justin Jefferson,WR,,10.4,Flo,Swiss Bombers,6794,00-0036322,Justin,Jefferson,WR2,867385478100488192,8
+2020,15,Sipper,Gotham Knights,MIA,DEF,MIA,12,Flo,Swiss Bombers,MIA,,Dave,Caldwell,DEF,867385478100488192,8
+2020,15,Sipper,Gotham Knights,Nick Chubb,FLEX,,11.6,Flo,Swiss Bombers,4988,00-0034791,Nick,Chubb,FLEX,867385478100488192,8
+2020,15,Sipper,Gotham Knights,Robert Woods,WR,,14.6,Flo,Swiss Bombers,1352,00-0030431,Robert,Woods,WR1,867385478100488192,8
+2020,16,Lukas,Peerli Bears,A.J. Brown,WR,,4.3,Sipper,Gotham Knights,5859,00-0035676,A.J.,Brown,WR2,300271201459122176,1
+2020,16,Lukas,Peerli Bears,Aaron Rodgers,QB,,28.45,Sipper,Gotham Knights,96,00-0023459,Aaron,Rodgers,QB,300271201459122176,1
+2020,16,Lukas,Peerli Bears,Austin Ekeler,RB,,11.8,Sipper,Gotham Knights,4663,00-0033699,Austin,Ekeler,RB,300271201459122176,1
+2020,16,Lukas,Peerli Bears,BUF,DEF,BUF,7,Sipper,Gotham Knights,BUF,,Dave,Caldwell,DEF,300271201459122176,1
+2020,16,Lukas,Peerli Bears,Calvin Ridley,WR,,12.3,Sipper,Gotham Knights,4981,00-0034837,Calvin,Ridley,WR1,300271201459122176,1
+2020,16,Lukas,Peerli Bears,Darren Waller,TE,,11.2,Sipper,Gotham Knights,2505,00-0031610,Darren,Waller,TE,300271201459122176,1
+2020,16,Lukas,Peerli Bears,Ka'imi Fairbairn,K,,5,Sipper,Gotham Knights,3451,00-0032726,Ka'imi,Fairbairn,K,300271201459122176,1
+2020,16,Lukas,Peerli Bears,Miles Sanders,FLEX,,12.4,Sipper,Gotham Knights,6151,00-0035243,Miles,Sanders,FLEX,300271201459122176,1
+2020,16,Sipper,Gotham Knights,Dalvin Cook,RB,,12.5,Lukas,Peerli Bears,4029,00-0033893,Dalvin,Cook,RB,867385478100488192,8
+2020,16,Sipper,Gotham Knights,George Kittle,TE,,9.2,Lukas,Peerli Bears,4217,00-0033288,George,Kittle,TE,867385478100488192,8
+2020,16,Sipper,Gotham Knights,Harrison Butker,K,,6,Lukas,Peerli Bears,4227,00-0033303,Harrison,Butker,K,867385478100488192,8
+2020,16,Sipper,Gotham Knights,Jalen Hurts,QB,,16,Lukas,Peerli Bears,6904,00-0036389,Jalen,Hurts,QB,867385478100488192,8
+2020,16,Sipper,Gotham Knights,Justin Jefferson,WR,,8.5,Lukas,Peerli Bears,6794,00-0036322,Justin,Jefferson,WR1,867385478100488192,8
+2020,16,Sipper,Gotham Knights,MIA,DEF,MIA,6,Lukas,Peerli Bears,MIA,,Dave,Caldwell,DEF,867385478100488192,8
+2020,16,Sipper,Gotham Knights,Nick Chubb,FLEX,,11.6,Lukas,Peerli Bears,4988,00-0034791,Nick,Chubb,FLEX,867385478100488192,8
+2020,16,Sipper,Gotham Knights,Robert Woods,WR,,4.9,Lukas,Peerli Bears,1352,00-0030431,Robert,Woods,WR2,867385478100488192,8
+2021,16,Edin,Ottakringer Radler,Christian Kirk,WR,,4.8,Kracher,Penzinger Pornstars,4950,00-0034775,Christian,Kirk,WR3,788788865686233088,5
+2021,16,Edin,Ottakringer Radler,Clyde Edwards-Helaire,RB,,8.1,Kracher,Penzinger Pornstars,6820,00-0036360,Clyde,Edwards-Helaire,RB2,788788865686233088,5
+2021,16,Edin,Ottakringer Radler,Cooper Kupp,WR,,11.3,Kracher,Penzinger Pornstars,4039,00-0033908,Cooper,Kupp,WR1,788788865686233088,5
+2021,16,Edin,Ottakringer Radler,DK Metcalf,WR,,9.1,Kracher,Penzinger Pornstars,5846,00-0035640,DK,Metcalf,WR2,788788865686233088,5
+2021,16,Edin,Ottakringer Radler,Damien Harris,RB,,25.3,Kracher,Penzinger Pornstars,5890,00-0035657,Damien,Harris,RB1,788788865686233088,5
+2021,16,Edin,Ottakringer Radler,George Kittle,TE,,2.1,Kracher,Penzinger Pornstars,4217,00-0033288,George,Kittle,TE,788788865686233088,5
+2021,16,Edin,Ottakringer Radler,Greg Zuerlein,K,,8,Kracher,Penzinger Pornstars,1266,00-0029621,Greg,Zuerlein,K,788788865686233088,5
+2021,16,Edin,Ottakringer Radler,KC,DEF,KC,14,Kracher,Penzinger Pornstars,KC,,Dave,Caldwell,DEF,788788865686233088,5
+2021,16,Edin,Ottakringer Radler,Matthew Stafford,QB,,5.65,Kracher,Penzinger Pornstars,421,00-0026498,Matthew,Stafford,QB,788788865686233088,5
+2021,16,Flo,Swiss Bombers,Alexander Mattison,RB,,12,Lukas,Peerli Bears,5987,00-0034972,Alexander,Mattison,RB1,618949694634192896,4
+2021,16,Flo,Swiss Bombers,Amari Cooper,WR,,13.5,Lukas,Peerli Bears,2309,00-0031544,Amari,Cooper,WR2,618949694634192896,4
+2021,16,Flo,Swiss Bombers,Dallas Goedert,TE,,2.8,Lukas,Peerli Bears,5022,00-0034351,Dallas,Goedert,TE,618949694634192896,4
+2021,16,Flo,Swiss Bombers,Jalen Hurts,QB,,18.65,Lukas,Peerli Bears,6904,00-0036389,Jalen,Hurts,QB,618949694634192896,4
+2021,16,Flo,Swiss Bombers,Jaylen Waddle,WR,,14.2,Lukas,Peerli Bears,7526,00-0036613,Jaylen,Waddle,WR1,618949694634192896,4
+2021,16,Flo,Swiss Bombers,Justin Jefferson,WR,,11.6,Lukas,Peerli Bears,6794,00-0036322,Justin,Jefferson,WR3,618949694634192896,4
+2021,16,Flo,Swiss Bombers,Najee Harris,RB,,11,Lukas,Peerli Bears,7528,00-0036893,Najee,Harris,RB2,618949694634192896,4
+2021,16,Flo,Swiss Bombers,PHI,DEF,PHI,18,Lukas,Peerli Bears,PHI,,Dave,Caldwell,DEF,618949694634192896,4
+2021,16,Flo,Swiss Bombers,Younghoe Koo,K,,9,Lukas,Peerli Bears,4666,00-0033702,Younghoe,Koo,K,618949694634192896,4
+2021,16,Kracher,Penzinger Pornstars,Cordarrelle Patterson,RB,,6.3,Edin,Ottakringer Radler,1535,00-0030578,Cordarrelle,Patterson,RB2,499669068995883008,2
+2021,16,Kracher,Penzinger Pornstars,Davante Adams,WR,,21.4,Edin,Ottakringer Radler,2133,00-0031381,Davante,Adams,WR2,499669068995883008,2
+2021,16,Kracher,Penzinger Pornstars,Dawson Knox,TE,,6.1,Edin,Ottakringer Radler,5906,00-0035689,Dawson,Knox,TE,499669068995883008,2
+2021,16,Kracher,Penzinger Pornstars,Deebo Samuel,WR,,17.1,Edin,Ottakringer Radler,5872,00-0035719,Deebo,Samuel,WR3,499669068995883008,2
+2021,16,Kracher,Penzinger Pornstars,Michael Badgley,K,,7,Edin,Ottakringer Radler,5230,00-0034084,Michael,Badgley,K,499669068995883008,2
+2021,16,Kracher,Penzinger Pornstars,Patrick Mahomes,QB,,24.9,Edin,Ottakringer Radler,4046,00-0033873,Patrick,Mahomes,QB,499669068995883008,2
+2021,16,Kracher,Penzinger Pornstars,Ronald Jones,RB,,13.1,Edin,Ottakringer Radler,5052,00-0034816,Ronald,Jones,RB1,499669068995883008,2
+2021,16,Kracher,Penzinger Pornstars,TB,DEF,TB,18,Edin,Ottakringer Radler,TB,,Dave,Caldwell,DEF,499669068995883008,2
+2021,16,Kracher,Penzinger Pornstars,Tee Higgins,WR,,29.4,Edin,Ottakringer Radler,6801,00-0036410,Tee,Higgins,WR1,499669068995883008,2
+2021,16,Lukas,Peerli Bears,Aaron Rodgers,QB,,25,Flo,Swiss Bombers,96,00-0023459,Aaron,Rodgers,QB,300271201459122176,1
+2021,16,Lukas,Peerli Bears,Antonio Brown,WR,,10.1,Flo,Swiss Bombers,536,00-0027793,Antonio,Brown,WR2,300271201459122176,1
+2021,16,Lukas,Peerli Bears,CeeDee Lamb,WR,,6.4,Flo,Swiss Bombers,6786,00-0036358,CeeDee,Lamb,WR3,300271201459122176,1
+2021,16,Lukas,Peerli Bears,Jonathan Taylor,RB,,10.8,Flo,Swiss Bombers,6813,00-0036223,Jonathan,Taylor,RB2,300271201459122176,1
+2021,16,Lukas,Peerli Bears,Justin Jackson,RB,,23.2,Flo,Swiss Bombers,5131,00-0034440,Justin,Jackson,RB1,300271201459122176,1
+2021,16,Lukas,Peerli Bears,Justin Tucker,K,,3,Flo,Swiss Bombers,1264,00-0029597,Justin,Tucker,K,300271201459122176,1
+2021,16,Lukas,Peerli Bears,MIA,DEF,MIA,26,Flo,Swiss Bombers,MIA,,Dave,Caldwell,DEF,300271201459122176,1
+2021,16,Lukas,Peerli Bears,Mark Andrews,TE,,17.5,Flo,Swiss Bombers,5012,00-0034753,Mark,Andrews,TE,300271201459122176,1
+2021,16,Lukas,Peerli Bears,Stefon Diggs,WR,,13.5,Flo,Swiss Bombers,2449,00-0031588,Stefon,Diggs,WR1,300271201459122176,1
+2021,17,Kracher,Penzinger Pornstars,Austin Ekeler,RB,,16.2,Lukas,Peerli Bears,4663,00-0033699,Austin,Ekeler,RB1,499669068995883008,2
+2021,17,Kracher,Penzinger Pornstars,Davante Adams,WR,,18.6,Lukas,Peerli Bears,2133,00-0031381,Davante,Adams,WR1,499669068995883008,2
+2021,17,Kracher,Penzinger Pornstars,Dawson Knox,TE,,0,Lukas,Peerli Bears,5906,00-0035689,Dawson,Knox,TE,499669068995883008,2
+2021,17,Kracher,Penzinger Pornstars,Deebo Samuel,WR,,13.2,Lukas,Peerli Bears,5872,00-0035719,Deebo,Samuel,WR2,499669068995883008,2
+2021,17,Kracher,Penzinger Pornstars,Patrick Mahomes,QB,,25.45,Lukas,Peerli Bears,4046,00-0033873,Patrick,Mahomes,QB,499669068995883008,2
+2021,17,Kracher,Penzinger Pornstars,Ronald Jones,RB,,2.7,Lukas,Peerli Bears,5052,00-0034816,Ronald,Jones,RB2,499669068995883008,2
+2021,17,Kracher,Penzinger Pornstars,TB,DEF,TB,4,Lukas,Peerli Bears,TB,,Dave,Caldwell,DEF,499669068995883008,2
+2021,17,Kracher,Penzinger Pornstars,Tee Higgins,WR,,6.2,Lukas,Peerli Bears,6801,00-0036410,Tee,Higgins,WR3,499669068995883008,2
+2021,17,Kracher,Penzinger Pornstars,Tyler Bass,K,,3,Lukas,Peerli Bears,7042,00-0036162,Tyler,Bass,K,499669068995883008,2
+2021,17,Lukas,Peerli Bears,Aaron Rodgers,QB,,25.2,Kracher,Penzinger Pornstars,96,00-0023459,Aaron,Rodgers,QB,300271201459122176,1
+2021,17,Lukas,Peerli Bears,Antonio Brown,WR,,2.6,Kracher,Penzinger Pornstars,536,00-0027793,Antonio,Brown,WR3,300271201459122176,1
+2021,17,Lukas,Peerli Bears,CeeDee Lamb,WR,,5.1,Kracher,Penzinger Pornstars,6786,00-0036358,CeeDee,Lamb,WR1,300271201459122176,1
+2021,17,Lukas,Peerli Bears,Jonathan Taylor,RB,,16.4,Kracher,Penzinger Pornstars,6813,00-0036223,Jonathan,Taylor,RB1,300271201459122176,1
+2021,17,Lukas,Peerli Bears,MIA,DEF,MIA,0,Kracher,Penzinger Pornstars,MIA,,Dave,Caldwell,DEF,300271201459122176,1
+2021,17,Lukas,Peerli Bears,Mark Andrews,TE,,8.9,Kracher,Penzinger Pornstars,5012,00-0034753,Mark,Andrews,TE,300271201459122176,1
+2021,17,Lukas,Peerli Bears,Ryan Succop,K,,5,Kracher,Penzinger Pornstars,391,00-0026968,Ryan,Succop,K,300271201459122176,1
+2021,17,Lukas,Peerli Bears,Sony Michel,RB,,14.9,Kracher,Penzinger Pornstars,4962,00-0034845,Sony,Michel,RB2,300271201459122176,1
+2021,17,Lukas,Peerli Bears,Stefon Diggs,WR,,4.2,Kracher,Penzinger Pornstars,2449,00-0031588,Stefon,Diggs,WR2,300271201459122176,1
+2022,16,Flo,Swiss Bombers,Brett Maher,K,,12,Nici,Vienna Dabdubs,4958,00-0030332,Brett,Maher,K,618949694634192896,4
+2022,16,Flo,Swiss Bombers,CeeDee Lamb,WR,DAL,22,Nici,Vienna Dabdubs,6786,00-0036358,CeeDee,Lamb,WR1,618949694634192896,4
+2022,16,Flo,Swiss Bombers,DEN,DEF,DEN,-4,Nici,Vienna Dabdubs,DEN,,Dave,Caldwell,DEF,618949694634192896,4
+2022,16,Flo,Swiss Bombers,James Conner,RB,ARI,17,Nici,Vienna Dabdubs,4137,00-0033553,James,Conner,RB1,618949694634192896,4
+2022,16,Flo,Swiss Bombers,Jerry Jeudy,WR,CLE,11.7,Nici,Vienna Dabdubs,6783,00-0036407,Jerry,Jeudy,WR2,618949694634192896,4
+2022,16,Flo,Swiss Bombers,Kirk Cousins,QB,ATL,26.15,Nici,Vienna Dabdubs,1166,00-0029604,Kirk,Cousins,QB,618949694634192896,4
+2022,16,Flo,Swiss Bombers,Stefon Diggs,WR,HOU,2.6,Nici,Vienna Dabdubs,2449,00-0031588,Stefon,Diggs,WR3,618949694634192896,4
+2022,16,Flo,Swiss Bombers,T.J. Hockenson,TE,MIN,20.9,Nici,Vienna Dabdubs,5844,00-0035229,T.J.,Hockenson,TE,618949694634192896,4
+2022,16,Flo,Swiss Bombers,Travis Etienne,RB,JAX,11.2,Nici,Vienna Dabdubs,7543,00-0036973,Travis,Etienne,RB2,618949694634192896,4
+2022,16,Jan,Ottakringer Chababos,Amon-Ra St. Brown,WR,DET,7.6,Matthias,Kagraner Ghettoboys,7547,00-0036963,Amon-Ra,St. Brown,WR3,851836703332212736,7
+2022,16,Jan,Ottakringer Chababos,DK Metcalf,WR,SEA,8.1,Matthias,Kagraner Ghettoboys,5846,00-0035640,DK,Metcalf,WR2,851836703332212736,7
+2022,16,Jan,Ottakringer Chababos,Darren Waller,TE,,5.8,Matthias,Kagraner Ghettoboys,2505,00-0031610,Darren,Waller,TE,851836703332212736,7
+2022,16,Jan,Ottakringer Chababos,Geno Smith,QB,SEA,12.35,Matthias,Kagraner Ghettoboys,1373,00-0030565,Geno,Smith,QB,851836703332212736,7
+2022,16,Jan,Ottakringer Chababos,Justin Jefferson,WR,MIN,18.3,Matthias,Kagraner Ghettoboys,6794,00-0036322,Justin,Jefferson,WR1,851836703332212736,7
+2022,16,Jan,Ottakringer Chababos,Justin Tucker,K,BAL,3,Matthias,Kagraner Ghettoboys,1264,00-0029597,Justin,Tucker,K,851836703332212736,7
+2022,16,Jan,Ottakringer Chababos,Kenneth Walker,RB,SEA,10.5,Matthias,Kagraner Ghettoboys,8151,00-0038134,Kenneth,Walker,RB1,851836703332212736,7
+2022,16,Jan,Ottakringer Chababos,Nick Chubb,RB,CLE,10.2,Matthias,Kagraner Ghettoboys,4988,00-0034791,Nick,Chubb,RB2,851836703332212736,7
+2022,16,Jan,Ottakringer Chababos,TB,DEF,TB,8,Matthias,Kagraner Ghettoboys,TB,,Dave,Caldwell,DEF,851836703332212736,7
+2022,16,Matthias,Kagraner Ghettoboys,BUF,DEF,BUF,10,Jan,Ottakringer Chababos,BUF,,Dave,Caldwell,DEF,788517875064360960,3
+2022,16,Matthias,Kagraner Ghettoboys,Christian Watson,WR,GB,4.9,Jan,Ottakringer Chababos,8167,00-0038124,Christian,Watson,WR2,788517875064360960,3
+2022,16,Matthias,Kagraner Ghettoboys,DeAndre Hopkins,WR,TEN,0.4,Jan,Ottakringer Chababos,1426,00-0030564,DeAndre,Hopkins,WR3,788517875064360960,3
+2022,16,Matthias,Kagraner Ghettoboys,Justin Fields,QB,PIT,10.05,Jan,Ottakringer Chababos,7591,00-0036945,Justin,Fields,QB,788517875064360960,3
+2022,16,Matthias,Kagraner Ghettoboys,Rhamondre Stevenson,RB,NE,0.3,Jan,Ottakringer Chababos,7611,00-0036875,Rhamondre,Stevenson,RB2,788517875064360960,3
+2022,16,Matthias,Kagraner Ghettoboys,Robbie Gould,K,,8,Jan,Ottakringer Chababos,49,00-0023252,Robbie,Gould,K,788517875064360960,3
+2022,16,Matthias,Kagraner Ghettoboys,Taysom Hill,TE,NO,10.6,Jan,Ottakringer Chababos,4381,00-0033357,Taysom,Hill,TE,788517875064360960,3
+2022,16,Matthias,Kagraner Ghettoboys,Terry McLaurin,WR,WAS,12.7,Jan,Ottakringer Chababos,5927,00-0035659,Terry,McLaurin,WR1,788517875064360960,3
+2022,16,Matthias,Kagraner Ghettoboys,Tony Pollard,RB,TEN,8,Jan,Ottakringer Chababos,5967,00-0035261,Tony,Pollard,RB1,788517875064360960,3
+2022,16,Nici,Vienna Dabdubs,Aaron Jones,RB,MIN,3.4,Flo,Swiss Bombers,4199,00-0033293,Aaron,Jones,RB2,832652919135375360,6
+2022,16,Nici,Vienna Dabdubs,Alvin Kamara,RB,NO,16,Flo,Swiss Bombers,4035,00-0033906,Alvin,Kamara,RB1,832652919135375360,6
+2022,16,Nici,Vienna Dabdubs,BAL,DEF,BAL,8,Flo,Swiss Bombers,BAL,,Dave,Caldwell,DEF,832652919135375360,6
+2022,16,Nici,Vienna Dabdubs,Gardner Minshew,QB,LV,24.25,Flo,Swiss Bombers,6011,00-0035289,Gardner,Minshew,QB,832652919135375360,6
+2022,16,Nici,Vienna Dabdubs,Harrison Butker,K,KC,6,Flo,Swiss Bombers,4227,00-0033303,Harrison,Butker,K,832652919135375360,6
+2022,16,Nici,Vienna Dabdubs,Keenan Allen,WR,CHI,10.4,Flo,Swiss Bombers,1479,00-0030279,Keenan,Allen,WR1,832652919135375360,6
+2022,16,Nici,Vienna Dabdubs,Michael Pittman,WR,IND,3.9,Flo,Swiss Bombers,6819,00-0036252,Michael,Pittman,WR3,832652919135375360,6
+2022,16,Nici,Vienna Dabdubs,Pat Freiermuth,TE,PIT,6.6,Flo,Swiss Bombers,7600,00-0036894,Pat,Freiermuth,TE,832652919135375360,6
+2022,16,Nici,Vienna Dabdubs,Tyreek Hill,WR,MIA,10.3,Flo,Swiss Bombers,3321,00-0033040,Tyreek,Hill,WR2,832652919135375360,6
+2022,17,Flo,Swiss Bombers,Brett Maher,K,,8,Jan,Ottakringer Chababos,4958,00-0030332,Brett,Maher,K,618949694634192896,4
+2022,17,Flo,Swiss Bombers,CeeDee Lamb,WR,DAL,10,Jan,Ottakringer Chababos,6786,00-0036358,CeeDee,Lamb,WR1,618949694634192896,4
+2022,17,Flo,Swiss Bombers,James Conner,RB,ARI,11,Jan,Ottakringer Chababos,4137,00-0033553,James,Conner,RB2,618949694634192896,4
+2022,17,Flo,Swiss Bombers,Jerry Jeudy,WR,CLE,3.8,Jan,Ottakringer Chababos,6783,00-0036407,Jerry,Jeudy,WR2,618949694634192896,4
+2022,17,Flo,Swiss Bombers,NE,DEF,NE,11,Jan,Ottakringer Chababos,NE,,Dave,Caldwell,DEF,618949694634192896,4
+2022,17,Flo,Swiss Bombers,Stefon Diggs,WR,HOU,2.6,Jan,Ottakringer Chababos,2449,00-0031588,Stefon,Diggs,WR3,618949694634192896,4
+2022,17,Flo,Swiss Bombers,T.J. Hockenson,TE,MIN,5.9,Jan,Ottakringer Chababos,5844,00-0035229,T.J.,Hockenson,TE,618949694634192896,4
+2022,17,Flo,Swiss Bombers,Travis Etienne,RB,JAX,19,Jan,Ottakringer Chababos,7543,00-0036973,Travis,Etienne,RB1,618949694634192896,4
+2022,17,Flo,Swiss Bombers,Trevor Lawrence,QB,JAX,4,Jan,Ottakringer Chababos,7523,00-0036971,Trevor,Lawrence,QB,618949694634192896,4
+2022,17,Jan,Ottakringer Chababos,ATL,DEF,ATL,4,Flo,Swiss Bombers,ATL,,Dave,Caldwell,DEF,851836703332212736,7
+2022,17,Jan,Ottakringer Chababos,Amon-Ra St. Brown,WR,DET,6.2,Flo,Swiss Bombers,7547,00-0036963,Amon-Ra,St. Brown,WR1,851836703332212736,7
+2022,17,Jan,Ottakringer Chababos,DK Metcalf,WR,SEA,0.3,Flo,Swiss Bombers,5846,00-0035640,DK,Metcalf,WR3,851836703332212736,7
+2022,17,Jan,Ottakringer Chababos,Darren Waller,TE,,12.2,Flo,Swiss Bombers,2505,00-0031610,Darren,Waller,TE,851836703332212736,7
+2022,17,Jan,Ottakringer Chababos,Geno Smith,QB,SEA,16.95,Flo,Swiss Bombers,1373,00-0030565,Geno,Smith,QB,851836703332212736,7
+2022,17,Jan,Ottakringer Chababos,Justin Jefferson,WR,MIN,1.5,Flo,Swiss Bombers,6794,00-0036322,Justin,Jefferson,WR2,851836703332212736,7
+2022,17,Jan,Ottakringer Chababos,Justin Tucker,K,BAL,7,Flo,Swiss Bombers,1264,00-0029597,Justin,Tucker,K,851836703332212736,7
+2022,17,Jan,Ottakringer Chababos,Kenneth Walker,RB,SEA,14.2,Flo,Swiss Bombers,8151,00-0038134,Kenneth,Walker,RB1,851836703332212736,7
+2022,17,Jan,Ottakringer Chababos,Nick Chubb,RB,CLE,11.6,Flo,Swiss Bombers,4988,00-0034791,Nick,Chubb,RB2,851836703332212736,7
+2023,16,Edin,Mexican Whalesharks,Brock Purdy,QB,SF,-1.05,Jan,Ottakringer Chababos,8183,00-0037834,Brock,Purdy,QB,788788865686233088,5
+2023,16,Edin,Mexican Whalesharks,Calvin Ridley,WR,TEN,17.8,Jan,Ottakringer Chababos,4981,00-0034837,Calvin,Ridley,WR2,788788865686233088,5
+2023,16,Edin,Mexican Whalesharks,CeeDee Lamb,WR,DAL,18.2,Jan,Ottakringer Chababos,6786,00-0036358,CeeDee,Lamb,WR1,788788865686233088,5
+2023,16,Edin,Mexican Whalesharks,David Njoku,TE,CLE,9.4,Jan,Ottakringer Chababos,4033,00-0033885,David,Njoku,TE,788788865686233088,5
+2023,16,Edin,Mexican Whalesharks,Deebo Samuel,WR,SF,5.4,Jan,Ottakringer Chababos,5872,00-0035719,Deebo,Samuel,WR3,788788865686233088,5
+2023,16,Edin,Mexican Whalesharks,Devin Singletary,RB,NYG,6.3,Jan,Ottakringer Chababos,6130,00-0035250,Devin,Singletary,RB1,788788865686233088,5
+2023,16,Edin,Mexican Whalesharks,Devon Achane,RB,MIA,3.1,Jan,Ottakringer Chababos,9226,00-0039040,Devon,Achane,RB2,788788865686233088,5
+2023,16,Edin,Mexican Whalesharks,PHI,DEF,PHI,4,Jan,Ottakringer Chababos,PHI,,Dave,Caldwell,DEF,788788865686233088,5
+2023,16,Edin,Mexican Whalesharks,Tyler Bass,K,BUF,4,Jan,Ottakringer Chababos,7042,00-0036162,Tyler,Bass,K,788788865686233088,5
+2023,16,Jan,Ottakringer Chababos,Alvin Kamara,RB,NO,3.5,Edin,Mexican Whalesharks,4035,00-0033906,Alvin,Kamara,RB2,851836703332212736,7
+2023,16,Jan,Ottakringer Chababos,Cooper Kupp,WR,LAR,4.9,Edin,Mexican Whalesharks,4039,00-0033908,Cooper,Kupp,WR3,851836703332212736,7
+2023,16,Jan,Ottakringer Chababos,DAL,DEF,DAL,1,Edin,Mexican Whalesharks,DAL,,Dave,Caldwell,DEF,851836703332212736,7
+2023,16,Jan,Ottakringer Chababos,Dak Prescott,QB,DAL,18.15,Edin,Mexican Whalesharks,3294,00-0033077,Dak,Prescott,QB,851836703332212736,7
+2023,16,Jan,Ottakringer Chababos,George Kittle,TE,SF,12.6,Edin,Mexican Whalesharks,4217,00-0033288,George,Kittle,TE,851836703332212736,7
+2023,16,Jan,Ottakringer Chababos,Jonathan Taylor,RB,IND,9.3,Edin,Mexican Whalesharks,6813,00-0036223,Jonathan,Taylor,RB1,851836703332212736,7
+2023,16,Jan,Ottakringer Chababos,Justin Jefferson,WR,MIN,19.1,Edin,Mexican Whalesharks,6794,00-0036322,Justin,Jefferson,WR1,851836703332212736,7
+2023,16,Jan,Ottakringer Chababos,Justin Tucker,K,BAL,9,Edin,Mexican Whalesharks,1264,00-0029597,Justin,Tucker,K,851836703332212736,7
+2023,16,Jan,Ottakringer Chababos,Rashee Rice,WR,KC,5.7,Edin,Mexican Whalesharks,10229,00-0039067,Rashee,Rice,WR2,851836703332212736,7
+2023,16,Lukas,Peerli Bears,A.J. Brown,WR,PHI,8,Sipper,Gotham Knights,5859,00-0035676,A.J.,Brown,WR2,300271201459122176,1
+2023,16,Lukas,Peerli Bears,Bijan Robinson,RB,ATL,12.2,Sipper,Gotham Knights,9509,00-0038542,Bijan,Robinson,RB1,300271201459122176,1
+2023,16,Lukas,Peerli Bears,Brandon Aubrey,K,DAL,7,Sipper,Gotham Knights,11533,00-0037692,Brandon,Aubrey,K,300271201459122176,1
+2023,16,Lukas,Peerli Bears,DEN,DEF,DEN,5,Sipper,Gotham Knights,DEN,,Dave,Caldwell,DEF,300271201459122176,1
+2023,16,Lukas,Peerli Bears,Jalen Hurts,QB,PHI,24.45,Sipper,Gotham Knights,6904,00-0036389,Jalen,Hurts,QB,300271201459122176,1
+2023,16,Lukas,Peerli Bears,James Cook,RB,BUF,4,Sipper,Gotham Knights,8138,00-0037248,James,Cook,RB2,300271201459122176,1
+2023,16,Lukas,Peerli Bears,Jordan Addison,WR,MIN,0.2,Sipper,Gotham Knights,9756,00-0038994,Jordan,Addison,WR3,300271201459122176,1
+2023,16,Lukas,Peerli Bears,Puka Nacua,WR,LAR,23,Sipper,Gotham Knights,9493,00-0039075,Puka,Nacua,WR1,300271201459122176,1
+2023,16,Lukas,Peerli Bears,Travis Kelce,TE,KC,4.4,Sipper,Gotham Knights,1466,00-0030506,Travis,Kelce,TE,300271201459122176,1
+2023,16,Sipper,Gotham Knights,Brandon McManus,K,,0,Lukas,Peerli Bears,1433,00-0029822,Brandon,McManus,K,867385478100488192,8
+2023,16,Sipper,Gotham Knights,Davante Adams,WR,LV,0.4,Lukas,Peerli Bears,2133,00-0031381,Davante,Adams,WR3,867385478100488192,8
+2023,16,Sipper,Gotham Knights,Isaiah Likely,TE,BAL,5.6,Lukas,Peerli Bears,8131,00-0037838,Isaiah,Likely,TE,867385478100488192,8
+2023,16,Sipper,Gotham Knights,Josh Allen,QB,BUF,24.35,Lukas,Peerli Bears,4984,00-0034857,Josh,Allen,QB,867385478100488192,8
+2023,16,Sipper,Gotham Knights,Josh Palmer,WR,LAC,4.7,Lukas,Peerli Bears,7670,00-0036988,Josh,Palmer,WR2,867385478100488192,8
+2023,16,Sipper,Gotham Knights,Kyren Williams,RB,LAR,15.4,Lukas,Peerli Bears,8150,00-0037840,Kyren,Williams,RB1,867385478100488192,8
+2023,16,Sipper,Gotham Knights,Raheem Mostert,RB,MIA,10,Lukas,Peerli Bears,2749,00-0031687,Raheem,Mostert,RB2,867385478100488192,8
+2023,16,Sipper,Gotham Knights,Tyreek Hill,WR,MIA,9.9,Lukas,Peerli Bears,3321,00-0033040,Tyreek,Hill,WR1,867385478100488192,8
+2023,16,Sipper,Gotham Knights,WAS,DEF,WAS,3,Lukas,Peerli Bears,WAS,,Dave,Caldwell,DEF,867385478100488192,8
+2023,17,Jan,Ottakringer Chababos,Cooper Kupp,WR,LAR,7.7,Lukas,Peerli Bears,4039,00-0033908,Cooper,Kupp,WR2,851836703332212736,7
+2023,17,Jan,Ottakringer Chababos,DAL,DEF,DAL,6,Lukas,Peerli Bears,DAL,,Dave,Caldwell,DEF,851836703332212736,7
+2023,17,Jan,Ottakringer Chababos,Dak Prescott,QB,DAL,21.75,Lukas,Peerli Bears,3294,00-0033077,Dak,Prescott,QB,851836703332212736,7
+2023,17,Jan,Ottakringer Chababos,George Kittle,TE,SF,2.9,Lukas,Peerli Bears,4217,00-0033288,George,Kittle,TE,851836703332212736,7
+2023,17,Jan,Ottakringer Chababos,Jonathan Taylor,RB,IND,15.4,Lukas,Peerli Bears,6813,00-0036223,Jonathan,Taylor,RB1,851836703332212736,7
+2023,17,Jan,Ottakringer Chababos,Justin Jefferson,WR,MIN,5.9,Lukas,Peerli Bears,6794,00-0036322,Justin,Jefferson,WR3,851836703332212736,7
+2023,17,Jan,Ottakringer Chababos,Justin Tucker,K,BAL,8,Lukas,Peerli Bears,1264,00-0029597,Justin,Tucker,K,851836703332212736,7
+2023,17,Jan,Ottakringer Chababos,Kenneth Walker,RB,SEA,12.5,Lukas,Peerli Bears,8151,00-0038134,Kenneth,Walker,RB2,851836703332212736,7
+2023,17,Jan,Ottakringer Chababos,Zay Flowers,WR,BAL,15.6,Lukas,Peerli Bears,9997,00-0039064,Zay,Flowers,WR1,851836703332212736,7
+2023,17,Lukas,Peerli Bears,A.J. Brown,WR,PHI,5.3,Jan,Ottakringer Chababos,5859,00-0035676,A.J.,Brown,WR3,300271201459122176,1
+2023,17,Lukas,Peerli Bears,Bijan Robinson,RB,ATL,8.6,Jan,Ottakringer Chababos,9509,00-0038542,Bijan,Robinson,RB1,300271201459122176,1
+2023,17,Lukas,Peerli Bears,Brandon Aubrey,K,DAL,9,Jan,Ottakringer Chababos,11533,00-0037692,Brandon,Aubrey,K,300271201459122176,1
+2023,17,Lukas,Peerli Bears,CLE,DEF,CLE,13,Jan,Ottakringer Chababos,CLE,,Dave,Caldwell,DEF,300271201459122176,1
+2023,17,Lukas,Peerli Bears,Jalen Hurts,QB,PHI,22.85,Jan,Ottakringer Chababos,6904,00-0036389,Jalen,Hurts,QB,300271201459122176,1
+2023,17,Lukas,Peerli Bears,James Cook,RB,BUF,4.4,Jan,Ottakringer Chababos,8138,00-0037248,James,Cook,RB2,300271201459122176,1
+2023,17,Lukas,Peerli Bears,Puka Nacua,WR,LAR,13.7,Jan,Ottakringer Chababos,9493,00-0039075,Puka,Nacua,WR1,300271201459122176,1
+2023,17,Lukas,Peerli Bears,Terry McLaurin,WR,WAS,11.1,Jan,Ottakringer Chababos,5927,00-0035659,Terry,McLaurin,WR2,300271201459122176,1
+2023,17,Lukas,Peerli Bears,Travis Kelce,TE,KC,1.6,Jan,Ottakringer Chababos,1466,00-0030506,Travis,Kelce,TE,300271201459122176,1
+2024,16,Lukas,Peerli Bears,Patrick Mahomes,QB,KC,25.3,Matthias,Kagraner Ghettoboys,4046,00-0033873,Patrick,Mahomes,QB,300271201459122176,1
+2024,16,Lukas,Peerli Bears,James Conner,RB,ARI,21.6,Matthias,Kagraner Ghettoboys,4137,00-0033553,James,Conner,RB1,300271201459122176,1
+2024,16,Lukas,Peerli Bears,Kyren Williams,RB,LAR,17.9,Matthias,Kagraner Ghettoboys,8150,00-0037840,Kyren,Williams,RB2,300271201459122176,1
+2024,16,Lukas,Peerli Bears,Ladd McConkey,WR,LAC,8.7,Matthias,Kagraner Ghettoboys,11635,00-0039915,Ladd,McConkey,WR1,300271201459122176,1
+2024,16,Lukas,Peerli Bears,Nico Collins,WR,HOU,6,Matthias,Kagraner Ghettoboys,7569,00-0036554,Nico,Collins,WR2,300271201459122176,1
+2024,16,Lukas,Peerli Bears,Cooper Kupp,WR,SEA,2.4,Matthias,Kagraner Ghettoboys,4039,00-0033908,Cooper,Kupp,WR3,300271201459122176,1
+2024,16,Lukas,Peerli Bears,Trey McBride,TE,ARI,2,Matthias,Kagraner Ghettoboys,8130,00-0037744,Trey,McBride,TE,300271201459122176,1
+2024,16,Lukas,Peerli Bears,Tyler Bass,K,BUF,7,Matthias,Kagraner Ghettoboys,7042,00-0036162,Tyler,Bass,K,300271201459122176,1
+2024,16,Lukas,Peerli Bears,GB,DEF,GB,17,Matthias,Kagraner Ghettoboys,GB,,Green Bay,Packers,DEF,300271201459122176,1
+2024,16,Matthias,Kagraner Ghettoboys,Josh Allen,QB,BUF,11.7,Lukas,Peerli Bears,4984,00-0034857,Josh,Allen,QB,788517875064360960,3
+2024,16,Matthias,Kagraner Ghettoboys,Josh Jacobs,RB,GB,15.7,Lukas,Peerli Bears,5850,00-0035700,Josh,Jacobs,RB1,788517875064360960,3
+2024,16,Matthias,Kagraner Ghettoboys,Rico Dowdle,RB,CAR,5.1,Lukas,Peerli Bears,7021,00-0036139,Rico,Dowdle,RB2,788517875064360960,3
+2024,16,Matthias,Kagraner Ghettoboys,Justin Jefferson,WR,MIN,24.4,Lukas,Peerli Bears,6794,00-0036322,Justin,Jefferson,WR1,788517875064360960,3
+2024,16,Matthias,Kagraner Ghettoboys,Davante Adams,WR,LAR,11.8,Lukas,Peerli Bears,2133,00-0031381,Davante,Adams,WR2,788517875064360960,3
+2024,16,Matthias,Kagraner Ghettoboys,Jerry Jeudy,WR,CLE,2,Lukas,Peerli Bears,6783,00-0036407,Jerry,Jeudy,WR3,788517875064360960,3
+2024,16,Matthias,Kagraner Ghettoboys,George Kittle,TE,SF,10.6,Lukas,Peerli Bears,4217,00-0033288,George,Kittle,TE,788517875064360960,3
+2024,16,Matthias,Kagraner Ghettoboys,Chris Boswell,K,PIT,6,Lukas,Peerli Bears,1945,00-0031136,Chris,Boswell,K,788517875064360960,3
+2024,16,Matthias,Kagraner Ghettoboys,CIN,DEF,CIN,18,Lukas,Peerli Bears,CIN,,Cincinnati,Bengals,DEF,788517875064360960,3
+2024,16,Flo,Swiss Bombers,Joe Burrow,QB,CIN,22.5,Edin,Mexican Whalesharks,6770,00-0036442,Joe,Burrow,QB,618949694634192896,4
+2024,16,Flo,Swiss Bombers,Saquon Barkley,RB,PHI,24,Edin,Mexican Whalesharks,4866,00-0034844,Saquon,Barkley,RB1,618949694634192896,4
+2024,16,Flo,Swiss Bombers,Devon Achane,RB,MIA,24,Edin,Mexican Whalesharks,9226,00-0039040,Devon,Achane,RB2,618949694634192896,4
+2024,16,Flo,Swiss Bombers,Amon-Ra St. Brown,WR,DET,12,Edin,Mexican Whalesharks,7547,00-0036963,Amon-Ra,St. Brown,WR1,618949694634192896,4
+2024,16,Flo,Swiss Bombers,DJ Moore,WR,CHI,7,Edin,Mexican Whalesharks,4983,00-0034827,DJ,Moore,WR2,618949694634192896,4
+2024,16,Flo,Swiss Bombers,Malik Nabers,WR,NYG,6.8,Edin,Mexican Whalesharks,11632,00-0039337,Malik,Nabers,WR3,618949694634192896,4
+2024,16,Flo,Swiss Bombers,Sam LaPorta,TE,DET,9.3,Edin,Mexican Whalesharks,10859,00-0039065,Sam,LaPorta,TE,618949694634192896,4
+2024,16,Flo,Swiss Bombers,Cameron Dicker,K,LAC,8,Edin,Mexican Whalesharks,8259,00-0037224,Cameron,Dicker,K,618949694634192896,4
+2024,16,Flo,Swiss Bombers,DET,DEF,DET,7,Edin,Mexican Whalesharks,DET,,Detroit,Lions,DEF,618949694634192896,4
+2024,16,Edin,Mexican Whalesharks,Lamar Jackson,QB,BAL,23.55,Flo,Swiss Bombers,4881,00-0034796,Lamar,Jackson,QB,788788865686233088,5
+2024,16,Edin,Mexican Whalesharks,Joe Mixon,RB,HOU,7.1,Flo,Swiss Bombers,4018,00-0033897,Joe,Mixon,RB1,788788865686233088,5
+2024,16,Edin,Mexican Whalesharks,Tony Pollard,RB,TEN,6,Flo,Swiss Bombers,5967,00-0035261,Tony,Pollard,RB2,788788865686233088,5
+2024,16,Edin,Mexican Whalesharks,CeeDee Lamb,WR,DAL,10.5,Flo,Swiss Bombers,6786,00-0036358,CeeDee,Lamb,WR1,788788865686233088,5
+2024,16,Edin,Mexican Whalesharks,Puka Nacua,WR,LAR,5.6,Flo,Swiss Bombers,9493,00-0039075,Puka,Nacua,WR2,788788865686233088,5
+2024,16,Edin,Mexican Whalesharks,DeVonta Smith,WR,PHI,5.1,Flo,Swiss Bombers,7525,00-0036912,DeVonta,Smith,WR3,788788865686233088,5
+2024,16,Edin,Mexican Whalesharks,Zach Ertz,TE,WAS,1.2,Flo,Swiss Bombers,1339,00-0030061,Zach,Ertz,TE,788788865686233088,5
+2024,16,Edin,Mexican Whalesharks,Wil Lutz,K,DEN,10,Flo,Swiss Bombers,3678,00-0032569,Wil,Lutz,K,788788865686233088,5
+2024,16,Edin,Mexican Whalesharks,BUF,DEF,BUF,13,Flo,Swiss Bombers,BUF,,Buffalo,Bills,DEF,788788865686233088,5
+2024,17,Lukas,Peerli Bears,Jayden Daniels,QB,WAS,31.05,Flo,Swiss Bombers,11566,00-0039910,Jayden,Daniels,QB,300271201459122176,1
+2024,17,Lukas,Peerli Bears,Kyren Williams,RB,LAR,12.2,Flo,Swiss Bombers,8150,00-0037840,Kyren,Williams,RB1,300271201459122176,1
+2024,17,Lukas,Peerli Bears,Zach Charbonnet,RB,SEA,7.6,Flo,Swiss Bombers,9753,00-0039165,Zach,Charbonnet,RB2,300271201459122176,1
+2024,17,Lukas,Peerli Bears,Ladd McConkey,WR,LAC,19.4,Flo,Swiss Bombers,11635,00-0039915,Ladd,McConkey,WR1,300271201459122176,1
+2024,17,Lukas,Peerli Bears,Jameson Williams,WR,DET,17.5,Flo,Swiss Bombers,8148,00-0037240,Jameson,Williams,WR2,300271201459122176,1
+2024,17,Lukas,Peerli Bears,Nico Collins,WR,HOU,5.9,Flo,Swiss Bombers,7569,00-0036554,Nico,Collins,WR3,300271201459122176,1
+2024,17,Lukas,Peerli Bears,Trey McBride,TE,ARI,17.3,Flo,Swiss Bombers,8130,00-0037744,Trey,McBride,TE,300271201459122176,1
+2024,17,Lukas,Peerli Bears,Jake Bates,K,DET,7,Flo,Swiss Bombers,11539,00-0039172,Jake,Bates,K,300271201459122176,1
+2024,17,Lukas,Peerli Bears,PHI,DEF,PHI,18,Flo,Swiss Bombers,PHI,,Philadelphia,Eagles,DEF,300271201459122176,1
+2024,17,Flo,Swiss Bombers,Joe Burrow,QB,CIN,36.1,Lukas,Peerli Bears,6770,00-0036442,Joe,Burrow,QB,618949694634192896,4
+2024,17,Flo,Swiss Bombers,Saquon Barkley,RB,PHI,16.9,Lukas,Peerli Bears,4866,00-0034844,Saquon,Barkley,RB1,618949694634192896,4
+2024,17,Flo,Swiss Bombers,Devon Achane,RB,MIA,3.8,Lukas,Peerli Bears,9226,00-0039040,Devon,Achane,RB2,618949694634192896,4
+2024,17,Flo,Swiss Bombers,Amon-Ra St. Brown,WR,DET,11,Lukas,Peerli Bears,7547,00-0036963,Amon-Ra,St. Brown,WR1,618949694634192896,4
+2024,17,Flo,Swiss Bombers,DJ Moore,WR,CHI,6.2,Lukas,Peerli Bears,4983,00-0034827,DJ,Moore,WR2,618949694634192896,4
+2024,17,Flo,Swiss Bombers,Keenan Allen,WR,,2.5,Lukas,Peerli Bears,1479,00-0030279,Keenan,Allen,WR3,618949694634192896,4
+2024,17,Flo,Swiss Bombers,Sam LaPorta,TE,DET,11.4,Lukas,Peerli Bears,10859,00-0039065,Sam,LaPorta,TE,618949694634192896,4
+2024,17,Flo,Swiss Bombers,Joshua Karty,K,LAR,6,Lukas,Peerli Bears,11789,00-0039750,Joshua,Karty,K,618949694634192896,4
+2024,17,Flo,Swiss Bombers,MIA,DEF,MIA,12,Lukas,Peerli Bears,MIA,,Miami,Dolphins,DEF,618949694634192896,4
+2025,16,Lukas,Peerli Bears,Joe Burrow,QB,CIN,34.05,Nici,Vienna Dabdubs,6770,00-0036442,Joe,Burrow,QB,300271201459122176,1
+2025,16,Lukas,Peerli Bears,Devon Achane,RB,MIA,14,Nici,Vienna Dabdubs,9226,00-0039040,Devon,Achane,RB1,300271201459122176,1
+2025,16,Lukas,Peerli Bears,TreVeyon Henderson,RB,NE,1.2,Nici,Vienna Dabdubs,12529,00-0040734,TreVeyon,Henderson,RB2,300271201459122176,1
+2025,16,Lukas,Peerli Bears,DJ Moore,WR,CHI,15.9,Nici,Vienna Dabdubs,4983,00-0034827,DJ,Moore,WR1,300271201459122176,1
+2025,16,Lukas,Peerli Bears,Jaxon Smith-Njigba,WR,SEA,14.6,Nici,Vienna Dabdubs,9488,00-0038543,Jaxon,Smith-Njigba,WR2,300271201459122176,1
+2025,16,Lukas,Peerli Bears,Mike Evans,WR,TB,8.1,Nici,Vienna Dabdubs,2216,00-0031408,Mike,Evans,WR3,300271201459122176,1
+2025,16,Lukas,Peerli Bears,Brock Bowers,TE,LV,8.3,Nici,Vienna Dabdubs,11604,00-0039338,Brock,Bowers,TE,300271201459122176,1
+2025,16,Lukas,Peerli Bears,Jake Bates,K,DET,5,Nici,Vienna Dabdubs,11539,00-0039172,Jake,Bates,K,300271201459122176,1
+2025,16,Lukas,Peerli Bears,NO,DEF,NO,18,Nici,Vienna Dabdubs,NO,,New Orleans,Saints,DEF,300271201459122176,1
+2025,16,Kracher,Währinger Waschbären,Bo Nix,QB,DEN,16.7,Flo,Swiss Bombers,11563,00-0039732,Bo,Nix,QB,499669068995883008,2
+2025,16,Kracher,Währinger Waschbären,James Cook,RB,BUF,23.4,Flo,Swiss Bombers,8138,00-0037248,James,Cook,RB1,499669068995883008,2
+2025,16,Kracher,Währinger Waschbären,Derrick Henry,RB,BAL,19.8,Flo,Swiss Bombers,3198,00-0032764,Derrick,Henry,RB2,499669068995883008,2
+2025,16,Kracher,Währinger Waschbären,Jameson Williams,WR,DET,7,Flo,Swiss Bombers,8148,00-0037240,Jameson,Williams,WR1,499669068995883008,2
+2025,16,Kracher,Währinger Waschbären,Amon-Ra St. Brown,WR,DET,5.4,Flo,Swiss Bombers,7547,00-0036963,Amon-Ra,St. Brown,WR2,499669068995883008,2
+2025,16,Kracher,Währinger Waschbären,Drake London,WR,ATL,2.7,Flo,Swiss Bombers,8112,00-0037238,Drake,London,WR3,499669068995883008,2
+2025,16,Kracher,Währinger Waschbären,George Kittle,TE,SF,16.5,Flo,Swiss Bombers,4217,00-0033288,George,Kittle,TE,499669068995883008,2
+2025,16,Kracher,Währinger Waschbären,Brandon Aubrey,K,DAL,4,Flo,Swiss Bombers,11533,00-0037692,Brandon,Aubrey,K,499669068995883008,2
+2025,16,Kracher,Währinger Waschbären,BUF,DEF,BUF,9,Flo,Swiss Bombers,BUF,,Buffalo,Bills,DEF,499669068995883008,2
+2025,16,Flo,Swiss Bombers,Jalen Hurts,QB,PHI,21.25,Kracher,Währinger Waschbären,6904,00-0036389,Jalen,Hurts,QB,618949694634192896,4
+2025,16,Flo,Swiss Bombers,Jonathan Taylor,RB,IND,12.9,Kracher,Währinger Waschbären,6813,00-0036223,Jonathan,Taylor,RB1,618949694634192896,4
+2025,16,Flo,Swiss Bombers,Jahmyr Gibbs,RB,DET,11.8,Kracher,Währinger Waschbären,9221,00-0039139,Jahmyr,Gibbs,RB2,618949694634192896,4
+2025,16,Flo,Swiss Bombers,Puka Nacua,WR,LAR,32.5,Kracher,Währinger Waschbären,9493,00-0039075,Puka,Nacua,WR1,618949694634192896,4
+2025,16,Flo,Swiss Bombers,Jauan Jennings,WR,SF,12.1,Kracher,Währinger Waschbären,7049,00-0036259,Jauan,Jennings,WR2,618949694634192896,4
+2025,16,Flo,Swiss Bombers,DeVonta Smith,WR,PHI,9.2,Kracher,Währinger Waschbären,7525,00-0036912,DeVonta,Smith,WR3,618949694634192896,4
+2025,16,Flo,Swiss Bombers,Colby Parkinson,TE,LAR,2.1,Kracher,Währinger Waschbären,6865,00-0036244,Colby,Parkinson,TE,618949694634192896,4
+2025,16,Flo,Swiss Bombers,Jason Myers,K,SEA,2,Kracher,Währinger Waschbären,2747,00-0031492,Jason,Myers,K,618949694634192896,4
+2025,16,Flo,Swiss Bombers,DEN,DEF,DEN,3,Kracher,Währinger Waschbären,DEN,,Denver,Broncos,DEF,618949694634192896,4
+2025,16,Nici,Vienna Dabdubs,Jacoby Brissett,QB,ARI,10.65,Lukas,Peerli Bears,3257,00-0033119,Jacoby,Brissett,QB,832652919135375360,6
+2025,16,Nici,Vienna Dabdubs,Chase Brown,RB,CIN,25.9,Lukas,Peerli Bears,9224,00-0038597,Chase,Brown,RB1,832652919135375360,6
+2025,16,Nici,Vienna Dabdubs,Travis Etienne,RB,JAX,11.6,Lukas,Peerli Bears,7543,00-0036973,Travis,Etienne,RB2,832652919135375360,6
+2025,16,Nici,Vienna Dabdubs,Michael Wilson,WR,ARI,10.2,Lukas,Peerli Bears,10232,00-0038559,Michael,Wilson,WR1,832652919135375360,6
+2025,16,Nici,Vienna Dabdubs,Justin Jefferson,WR,MIN,8.5,Lukas,Peerli Bears,6794,00-0036322,Justin,Jefferson,WR2,832652919135375360,6
+2025,16,Nici,Vienna Dabdubs,Jaylen Waddle,WR,MIA,7.2,Lukas,Peerli Bears,7526,00-0036613,Jaylen,Waddle,WR3,832652919135375360,6
+2025,16,Nici,Vienna Dabdubs,Kyle Pitts,TE,ATL,10.7,Lukas,Peerli Bears,7553,00-0036970,Kyle,Pitts,TE,832652919135375360,6
+2025,16,Nici,Vienna Dabdubs,Ka'imi Fairbairn,K,HOU,13,Lukas,Peerli Bears,3451,00-0032726,Ka'imi,Fairbairn,K,832652919135375360,6
+2025,16,Nici,Vienna Dabdubs,HOU,DEF,HOU,10,Lukas,Peerli Bears,HOU,,Houston,Texans,DEF,832652919135375360,6
+2025,17,Lukas,Peerli Bears,Joe Burrow,QB,CIN,22.45,Flo,Swiss Bombers,6770,00-0036442,Joe,Burrow,QB,300271201459122176,1
+2025,17,Lukas,Peerli Bears,Devon Achane,RB,MIA,11.2,Flo,Swiss Bombers,9226,00-0039040,Devon,Achane,RB1,300271201459122176,1
+2025,17,Lukas,Peerli Bears,TreVeyon Henderson,RB,NE,8.2,Flo,Swiss Bombers,12529,00-0040734,TreVeyon,Henderson,RB2,300271201459122176,1
+2025,17,Lukas,Peerli Bears,Mike Evans,WR,TB,8.1,Flo,Swiss Bombers,2216,00-0031408,Mike,Evans,WR1,300271201459122176,1
+2025,17,Lukas,Peerli Bears,Jaxon Smith-Njigba,WR,SEA,7.2,Flo,Swiss Bombers,9488,00-0038543,Jaxon,Smith-Njigba,WR2,300271201459122176,1
+2025,17,Lukas,Peerli Bears,DJ Moore,WR,CHI,0.7,Flo,Swiss Bombers,4983,00-0034827,DJ,Moore,WR3,300271201459122176,1
+2025,17,Lukas,Peerli Bears,Juwan Johnson,TE,NO,9.5,Flo,Swiss Bombers,7002,00-0036040,Juwan,Johnson,TE,300271201459122176,1
+2025,17,Lukas,Peerli Bears,Cam Little,K,JAX,11,Flo,Swiss Bombers,11786,00-0039409,Cam,Little,K,300271201459122176,1
+2025,17,Lukas,Peerli Bears,NYG,DEF,NYG,17,Flo,Swiss Bombers,NYG,,New York,Giants,DEF,300271201459122176,1
+2025,17,Flo,Swiss Bombers,Trevor Lawrence,QB,JAX,20.75,Lukas,Peerli Bears,7523,00-0036971,Trevor,Lawrence,QB,618949694634192896,4
+2025,17,Flo,Swiss Bombers,Jonathan Taylor,RB,IND,13.4,Lukas,Peerli Bears,6813,00-0036223,Jonathan,Taylor,RB1,618949694634192896,4
+2025,17,Flo,Swiss Bombers,Jahmyr Gibbs,RB,DET,3.4,Lukas,Peerli Bears,9221,00-0039139,Jahmyr,Gibbs,RB2,618949694634192896,4
+2025,17,Flo,Swiss Bombers,Stefon Diggs,WR,NE,15.1,Lukas,Peerli Bears,2449,00-0031588,Stefon,Diggs,WR1,618949694634192896,4
+2025,17,Flo,Swiss Bombers,Puka Nacua,WR,LAR,9.7,Lukas,Peerli Bears,9493,00-0039075,Puka,Nacua,WR2,618949694634192896,4
+2025,17,Flo,Swiss Bombers,Jauan Jennings,WR,SF,9.2,Lukas,Peerli Bears,7049,00-0036259,Jauan,Jennings,WR3,618949694634192896,4
+2025,17,Flo,Swiss Bombers,Taysom Hill,TE,NO,0,Lukas,Peerli Bears,4381,00-0033357,Taysom,Hill,TE,618949694634192896,4
+2025,17,Flo,Swiss Bombers,Jason Myers,K,SEA,8,Lukas,Peerli Bears,2747,00-0031492,Jason,Myers,K,618949694634192896,4
+2025,17,Flo,Swiss Bombers,DEN,DEF,DEN,5,Lukas,Peerli Bears,DEN,,Denver,Broncos,DEF,618949694634192896,4

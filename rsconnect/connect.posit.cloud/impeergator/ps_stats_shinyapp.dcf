@@ -1,0 +1,12 @@
+name: ps_stats_shinyapp
+title: PS_Stats_ShinyApp
+username: impeergator
+account: impeergator
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a0aa3b-8e92-d8aa-e0ad-9648e5958372
+bundleId:
+url: https://connect.posit.cloud/impeergator/content/01a0aa3b-8e92-d8aa-e0ad-9648e5958372
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
