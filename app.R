@@ -42,7 +42,7 @@ source_functions()
 
 # UI section
 ui <- fluidPage(
-  titlePanel("Fantasy Football PS League Database"),
+  titlePanel("Fantasy Football Chili con Carson League Database"),
 
     mainPanel(
       tabsetPanel(
